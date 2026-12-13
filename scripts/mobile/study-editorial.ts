@@ -21,9 +21,18 @@ export function buildStudyEditorial() {
       chapterIds: lesson.chapters.map((chapter) => chapter.id),
     };
     for (const chapter of lesson.chapters) {
-      if (chapters[chapter.id] && JSON.stringify(chapters[chapter.id]) !== JSON.stringify(chapter))
+      // Installed Android readers predate comparison disclosures: preserve their complete text.
+      const { comparisonParagraphs, ...base } = chapter;
+      const projected = {
+        ...base,
+        paragraphs: [...base.paragraphs, ...(comparisonParagraphs ?? [])],
+      };
+      if (
+        chapters[chapter.id] &&
+        JSON.stringify(chapters[chapter.id]) !== JSON.stringify(projected)
+      )
         throw new Error(`Capítulo editorial conflitante: ${chapter.id}`);
-      chapters[chapter.id] = chapter;
+      chapters[chapter.id] = projected;
     }
   }
   return {

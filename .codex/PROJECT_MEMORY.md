@@ -1,5 +1,18 @@
 # Project Memory
 
+## Apresentação compacta de referências — 2026-12-13
+
+- Conteúdo histórico separa comparisonParagraphs em disclosure Comparar interpretações;
+  guideCourse projeta seção opcional collapsible e preserva quatro seções principais.
+  Sem alterar IDs/progresso. Export editorial Android continua achatando texto completo.
+- ChapterAcervoReadings: referência por linha; trecho e tradução sob Conferir na fonte;
+  justificativa em detalhe próprio. Proof-text no leitor começa recolhido; proveniência,
+  limites e Rastro nos detalhes, mantendo estado automático/perspectiva compactos.
+- 709tests/113files + 11testes focados (inclui novoSSR), tsc/lint/build e HTTP200 passaram.
+  QA browser bloqueado: Local browser access is unavailable for this chat. Não alegar
+  validação visual/interativa. Doc:docs/qa/reading-clarity-2026-12-13.md.
+  Sem DB/importação/backups/APK nesta tarefa.
+
 ## Aprofundamento histórico pelo acervo — 2026-12-13
 
 - 28 recortes fixados por edição/hash de página/offsets: Suma5, Catecismo11,

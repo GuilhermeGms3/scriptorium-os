@@ -28,6 +28,7 @@ import { CoursePassageReading } from "./course-passages";
 import { StudyFoundation } from "./study-foundation";
 import { CourseAssignedReadings } from "./course-assigned-readings";
 import { ChapterAcervoReadings } from "./chapter-acervo-readings";
+import { CourseSectionView } from "./course-section-view";
 import {
   CourseExternalReferences,
   CourseLibraryInventory,
@@ -361,34 +362,12 @@ function CourseModuleWorkspace({
           <article className="course-lesson">
             <h2>{currentLesson.title}</h2>
             {currentLesson.sections.map((section, index) => (
-              <section
+              <CourseSectionView
                 key={`${currentLesson.id}:${index}`}
-                className={`course-section course-section-${section.kind}`}
-              >
-                <p className="course-role">{sectionLabels[section.kind]}</p>
-                <h3>{section.title}</h3>
-                {section.paragraphs.map((paragraph, i) => (
-                  <p key={i}>{paragraph}</p>
-                ))}
-                {section.references.length > 0 && (
-                  <details className="course-citations">
-                    <summary>Referências desta explicação</summary>
-                    <ul>
-                      {section.references
-                        .map((id) => course.references.find((ref) => ref.id === id))
-                        .filter((ref) => ref !== undefined)
-                        .map((ref) => (
-                          <li key={ref.id}>
-                            <a href={ref.url} target="_blank" rel="noreferrer">
-                              {ref.title} ↗
-                            </a>
-                            <small>{ref.perspective}</small>
-                          </li>
-                        ))}
-                    </ul>
-                  </details>
-                )}
-              </section>
+                section={section}
+                references={course.references}
+                roleLabel={sectionLabels[section.kind]}
+              />
             ))}
             {currentLesson.acervoReadings && (
               <ChapterAcervoReadings key={currentLesson.id} {...currentLesson.acervoReadings} />

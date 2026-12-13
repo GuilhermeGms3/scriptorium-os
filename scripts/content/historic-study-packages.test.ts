@@ -7,6 +7,7 @@ import {
 } from "../../src/lib/content/study-lessons/historic-acervo-readings";
 import { HISTORIC_CHRISTIANITY_CHAPTERS } from "../../src/lib/content/study-lessons/historic-christianity";
 import { guideCourse } from "../../src/lib/content/study-courses/guide-course";
+import { buildStudyEditorial } from "../mobile/study-editorial";
 
 const text =
   "Synthetic theological argument cites Romans, but other mentions do not imply additional links.";
@@ -62,11 +63,21 @@ describe("selected historical sources", () => {
     expect(HISTORIC_ACERVO_READINGS).toHaveLength(28);
     expect(HISTORIC_ACERVO_READINGS.reduce((sum, r) => sum + r.targets.length, 0)).toBe(25);
     const readings = new Map(HISTORIC_ACERVO_READINGS.map((r) => [r.id, r]));
+    const mobile = buildStudyEditorial();
     for (const chapter of HISTORIC_CHRISTIANITY_CHAPTERS) {
       expect(chapter.readingIds?.length, chapter.id).toBeGreaterThan(0);
       for (const id of chapter.readingIds ?? [])
         expect(readings.get(id)?.chapterIds).toContain(chapter.id);
-      expect(chapter.paragraphs.length).toBeGreaterThanOrEqual(4);
+      expect(chapter.paragraphs.length).toBeGreaterThanOrEqual(3);
+      expect(chapter.comparisonParagraphs?.length).toBeGreaterThan(0);
+      expect(mobile.chapters[chapter.id]?.paragraphs).toEqual([
+        ...chapter.paragraphs,
+        ...(chapter.comparisonParagraphs ?? []),
+      ]);
+      const projected = course.modules[0]!.lessons.find((lesson) => lesson.id === chapter.id)!;
+      expect(projected.sections.find((section) => section.collapsible)?.paragraphs).toEqual(
+        chapter.comparisonParagraphs,
+      );
     }
     expect(new Set(HISTORIC_ACERVO_READINGS.map((r) => r.checksum)).size).toBe(7);
   });

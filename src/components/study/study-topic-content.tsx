@@ -111,6 +111,18 @@ export function StudyTopicContent({ topic }: { topic: StudyTopic }) {
         {current.paragraphs.map((paragraph, position) => (
           <p key={`${current.id}:${position}`}>{paragraph}</p>
         ))}
+        {!!current.comparisonParagraphs?.length && (
+          <details className="my-6 border-y border-border py-4">
+            <summary className="cursor-pointer text-sm font-medium">
+              Comparar interpretações
+            </summary>
+            <div className="mt-4 space-y-4">
+              {current.comparisonParagraphs.map((paragraph, i) => (
+                <p key={i}>{paragraph}</p>
+              ))}
+            </div>
+          </details>
+        )}
         {!!current.readingIds?.length && (
           <ChapterAcervoReadings
             key={current.id}

@@ -9,6 +9,7 @@ export interface CourseReference {
   perspective: string;
 }
 export interface CourseSection {
+  collapsible?: boolean;
   kind: "introduction" | "concept" | "example" | "discussion" | "conclusion";
   title: string;
   paragraphs: readonly string[];

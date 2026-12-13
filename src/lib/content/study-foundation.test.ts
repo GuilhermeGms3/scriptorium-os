@@ -72,7 +72,11 @@ describe("formação e fundamentação", () => {
       const module = course.modules[0]!;
       expect(course.id).toBe(`guia-${guide.id}`);
       expect(module.lessons.length).toBeGreaterThan(0);
-      expect(module.lessons.every((lesson) => lesson.sections.length === 4)).toBe(true);
+      expect(
+        module.lessons.every(
+          (lesson) => lesson.sections.filter((section) => !section.collapsible).length === 4,
+        ),
+      ).toBe(true);
       expect(new Set(module.passages.map((passage) => passage.id)).size).toBe(
         module.passages.length,
       );

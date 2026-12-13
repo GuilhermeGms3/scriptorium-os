@@ -56,6 +56,17 @@ export function guideCourse(id: string): StudyCourse | null {
               paragraphs: chapter.paragraphs,
               references: chapter.references,
             },
+            ...(chapter.comparisonParagraphs?.length
+              ? [
+                  {
+                    kind: "discussion" as const,
+                    title: "Comparar interpretações",
+                    paragraphs: chapter.comparisonParagraphs,
+                    references: chapter.references,
+                    collapsible: true,
+                  },
+                ]
+              : []),
             ...(chapter.deepening
               ? [
                   {

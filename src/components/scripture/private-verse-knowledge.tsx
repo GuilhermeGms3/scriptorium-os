@@ -315,28 +315,31 @@ export function PrivateLinkCard({
           >
             {relation.payload.contextualAnalysis.summary}
           </button>
-          <p className="text-xs text-muted-foreground">
-            {relation.payload.referenceRole === "lexical-mention"
-              ? "Trecho de obra de referência · menção bíblica, não comentário direto do versículo."
-              : relation.payload.contextualAnalysis.mode === "source-excerpt"
-                ? relation.payload.referenceRole === "proof-text"
-                  ? `${relation.payload.contextualAnalysis.sourceContext?.kind === "theological-treatise" ? "Trecho teológico original" : "Texto confessional original"} · citação bíblica, não exegese universal.`
-                  : "Comentário original extraído · ligação automática, não revisada por pessoa."
-                : "Síntese contextual assistida por máquina · não revisada por pessoa."}
-          </p>
-          {relation.payload.contextualAnalysis.sourceContext && (
-            <p className="text-xs text-muted-foreground">
-              {relation.payload.contextualAnalysis.sourceContext.sectionPath.join(" › ")}
-              {relation.payload.contextualAnalysis.sourceContext.traditionLabel
-                ? ` · ${relation.payload.contextualAnalysis.sourceContext.traditionLabel}`
-                : ""}
+          <details className="text-xs text-muted-foreground">
+            <summary className="cursor-pointer">Perspectiva e critérios desta leitura</summary>
+            <p className="mt-2 text-xs text-muted-foreground">
+              {relation.payload.referenceRole === "lexical-mention"
+                ? "Trecho de obra de referência · menção bíblica, não comentário direto do versículo."
+                : relation.payload.contextualAnalysis.mode === "source-excerpt"
+                  ? relation.payload.referenceRole === "proof-text"
+                    ? `${relation.payload.contextualAnalysis.sourceContext?.kind === "theological-treatise" ? "Trecho teológico original" : "Texto confessional original"} · citação bíblica, não exegese universal.`
+                    : "Comentário original extraído · ligação automática, não revisada por pessoa."
+                  : "Síntese contextual assistida por máquina · não revisada por pessoa."}
             </p>
-          )}
-          {relation.payload.contextualAnalysis.limitations.map((value) => (
-            <p key={value} className="border-l-2 border-amber-500/40 pl-2 text-muted-foreground">
-              {value}
-            </p>
-          ))}
+            {relation.payload.contextualAnalysis.sourceContext && (
+              <p className="text-xs text-muted-foreground">
+                {relation.payload.contextualAnalysis.sourceContext.sectionPath.join(" › ")}
+                {relation.payload.contextualAnalysis.sourceContext.traditionLabel
+                  ? ` · ${relation.payload.contextualAnalysis.sourceContext.traditionLabel}`
+                  : ""}
+              </p>
+            )}
+            {relation.payload.contextualAnalysis.limitations.map((value) => (
+              <p key={value} className="border-l-2 border-amber-500/40 pl-2 text-muted-foreground">
+                {value}
+              </p>
+            ))}
+          </details>
         </section>
       )}
       {!relation.payload.contextualAnalysis && context === "bible-reader" && (
@@ -551,10 +554,12 @@ export function CommentaryNote({
       <AppLink href={href} className="commentary-source hover:underline hover:underline-offset-4">
         {item.document.title} · p. {item.pages.map((page) => page + 1).join(", ")}
       </AppLink>
-      {collapsible ? (
+      {collapsible || payload.referenceRole === "proof-text" ? (
         <details className="mt-2">
           <summary className="cursor-pointer text-xs text-muted-foreground">
-            Contexto de {passageLinkLabel(payload.passage)}
+            {payload.referenceRole === "proof-text"
+              ? "Conferir referência teológica"
+              : `Contexto de ${passageLinkLabel(payload.passage)}`}
             {longPatristicContext ? " · exposição patrística" : ""}
           </summary>
           {commentary}
@@ -562,9 +567,25 @@ export function CommentaryNote({
       ) : (
         commentary
       )}
-      <p className="commentary-meta mt-3">
-        {commentaryProvenance(item)}. Abra a fonte para ler o trecho completo.
-      </p>
+      <details className="commentary-meta mt-2">
+        <summary className="cursor-pointer text-xs text-muted-foreground">
+          {analysis?.sourceContext?.traditionLabel ??
+            (analysis?.mode === "source-excerpt" ? "Texto da fonte" : "Síntese do estudo")}{" "}
+          · {item.reviewState === "confirmed" ? "Ligação confirmada" : "Associação automática"}
+        </summary>
+        <p className="mt-2">{commentaryProvenance(item)}</p>
+        {analysis?.limitations.map((limit) => (
+          <p key={limit} className="mt-1">
+            {limit}
+          </p>
+        ))}
+        <AppLink
+          href={`/trace?proposal=${encodeURIComponent(item.id)}&state=all&offset=0`}
+          className="mt-2 inline-block underline"
+        >
+          Ver rastro da ligação
+        </AppLink>
+      </details>
     </aside>
   );
 }
