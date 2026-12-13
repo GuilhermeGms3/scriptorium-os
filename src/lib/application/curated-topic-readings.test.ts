@@ -31,6 +31,36 @@ async function fixture() {
 }
 
 describe("edition-pinned thematic readings", () => {
+  it("returns only the pinned UTF-16 interval and a matching original-page highlight", async () => {
+    const { reading, dependencies } = await fixture();
+    const selected = { ...reading, selection: { start: 10, end: 35 } };
+    const result = await loadCuratedTopicReadings("topic:one", dependencies, [selected]);
+    expect(result.items[0]?.excerpt).toBe(text.slice(10, 35));
+    expect(result.items[0]?.source).toMatchObject({
+      selection: { start: 10, end: 35, quote: text.slice(10, 35) },
+    });
+    const anchored = await loadCuratedTopicReadings(
+      "topic:one",
+      { ...dependencies, unit: async () => "unit:exact" },
+      [selected],
+    );
+    expect(anchored.items[0]?.source).toMatchObject({
+      unitId: "unit:exact",
+      selection: { start: 0, end: 25, quote: text.slice(10, 35) },
+    });
+    for (const selection of [
+      { start: -1, end: 12 },
+      { start: 10, end: 9 },
+      { start: 0, end: text.length + 1 },
+      { start: 1.5, end: 20 },
+    ]) {
+      const invalid = await loadCuratedTopicReadings("topic:one", dependencies, [
+        { ...reading, selection },
+      ]);
+      expect(invalid.items).toEqual([]);
+      expect(invalid.warnings).toHaveLength(1);
+    }
+  });
   it("resolves the exact original page without publishing a search snippet as commentary", async () => {
     const { reading, dependencies } = await fixture();
     const result = await loadCuratedTopicReadings("topic:one", dependencies, [reading]);

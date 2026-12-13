@@ -1,5 +1,25 @@
 # Project Memory
 
+## Aprofundamento histórico pelo acervo — 2026-12-13
+
+- 28 recortes fixados por edição/hash de página/offsets: Suma5, Catecismo11,
+  Institutas8 (7EN+1PT), Agostinho4 (Confissões, Doutrina Cristã, João); sete documentos.
+  27.150 caracteres literais disponíveis do acervo; 13 lições com comparação adicional.
+- Publicados no workspace canônico com serviços existentes: 28 relações temáticas,
+  25 bíblicas (20 capítulos/44 endereços, não 44 comentários individuais).
+  verify=0novas/28+25reutilizadas; consumidores25/25 presentes. Mesmos65documentos,
+  hashes de documentos/notas/estudos preservados; nenhuma cópia pesada/backup novo.
+- Chapter.readingIds e CourseLesson.acervoReadings ligam fontes às duas apresentações;
+  guideCourse preserva passagens por lição e IDs/progresso. Fonte resolve unidade por
+  hash+intervalo, abre destaque na Biblioteca e deduplica unidade no catálogo do tema.
+- ContextualAnalysis aceita theological-treatise; texto-prova continua cites, com
+  autoria/tradição, apresentado como trecho teológico. Nenhuma revisão humana simulada.
+- CLI scripts/content/deepen-historic-study.ts: dry-run/publish/verify, publicação
+  com lock, transação única e opção explícita without-full-backup. Não aplica migrations.
+- 709tests/113arquivos, tsc/lint/build passaram. QA Suma1710 desde tema até Biblioteca
+  com mark. Novo guia bloqueado por pré-requisitos no perfil; sem contorná-los.
+  Sem APK/patch mobile nesta entrega. Doc:docs/content/cristianismo-historico-acervo-2026-12-13.md.
+
 ## Cristianismo histórico e discernimento — 2026-12-13
 
 - Nova trilha cristianismo-historico/Fundamentos cristãos: quatro módulos, 13 lições

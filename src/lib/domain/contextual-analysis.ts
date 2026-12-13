@@ -15,6 +15,7 @@ export const ContextualAnalysisSchema = z.object({
         "cultural-commentary",
         "biblical-handbook",
         "methodological-study",
+        "theological-treatise",
       ]),
       locator: z.string().min(1).max(300),
       sectionPath: z.array(z.string().min(1).max(300)).max(8),

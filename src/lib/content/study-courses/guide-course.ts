@@ -35,6 +35,20 @@ export function guideCourse(id: string): StudyCourse | null {
         lessons: lesson.chapters.map((chapter) => ({
           id: chapter.id,
           title: chapter.title,
+          ...(chapter.passages?.length
+            ? {
+                passages: chapter.passages.map((p) => ({
+                  id: `${chapter.id}:${p.label}`,
+                  label: p.label,
+                  purpose:
+                    "Passagem relacionada à lição; confira seu contexto e o uso de cada fonte.",
+                  ref: p.ref,
+                })),
+              }
+            : {}),
+          ...(chapter.readingIds?.length
+            ? { acervoReadings: { topicId: `study-guide:${id}`, readingIds: chapter.readingIds } }
+            : {}),
           sections: [
             {
               kind: "concept",

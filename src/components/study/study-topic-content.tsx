@@ -7,6 +7,7 @@ import type { StudyTopic } from "../../lib/application/study-topic-service";
 import { Button } from "../ui/button";
 import { StudyTopicDeepening } from "./study-topic-deepening";
 import { StudyFoundation } from "./study-foundation";
+import { ChapterAcervoReadings } from "./chapter-acervo-readings";
 
 export function StudyTopicContent({ topic }: { topic: StudyTopic }) {
   const [index, setIndex] = useState(0);
@@ -110,6 +111,13 @@ export function StudyTopicContent({ topic }: { topic: StudyTopic }) {
         {current.paragraphs.map((paragraph, position) => (
           <p key={`${current.id}:${position}`}>{paragraph}</p>
         ))}
+        {!!current.readingIds?.length && (
+          <ChapterAcervoReadings
+            key={current.id}
+            topicId={topic.id}
+            readingIds={current.readingIds}
+          />
+        )}
         {current.deepening && (
           <StudyTopicDeepening
             key={current.id}

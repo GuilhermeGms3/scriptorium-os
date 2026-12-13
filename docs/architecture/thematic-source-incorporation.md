@@ -12,6 +12,18 @@ Uma seção não vira comentário de versículo apenas porque contém uma refer�
 
 Todos usam o workspace canônico. Não existe banco temático paralelo.
 
+A [curadoria de Cristianismo histórico](../content/cristianismo-historico-acervo-2026-12-13.md)
+acrescenta intervalos de leitura fixados por hash da página. `LessonChapter.readingIds`
+e `CourseLesson.acervoReadings` apontam para esses mesmos localizadores; as passagens
+de cada lição são preservadas na projeção dos guias. O cliente lê o original privado
+sob demanda, sem embutir o texto do livro no JavaScript público. Unidades temáticas
+publicadas são resolvidas por documento, página, offsets e checksum textual para
+levar o destaque até a Biblioteca e eliminar duplicações de consulta.
+
+O contexto `theological-treatise` identifica tratados como Suma e Institutas.
+Texto-prova nesses tratados exige `cites` e contexto explícito, como nos catecismos
+e confissões; não vira comentário exegético pela simples presença de uma citação.
+
 ## Fluxo e contrato
 
 1. `services/semantic-engine/app/thematic_sources.py` lê páginas já extraídas, em SQLite somente leitura.

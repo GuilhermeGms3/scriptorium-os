@@ -53,7 +53,9 @@ export const ContextualReadingService = {
       if (
         note.referenceRole === "proof-text" &&
         (note.relationType !== "cites" ||
-          !["catechism", "confession"].includes(note.analysis.sourceContext?.kind ?? ""))
+          !["catechism", "confession", "theological-treatise"].includes(
+            note.analysis.sourceContext?.kind ?? "",
+          ))
       )
         throw new Error("Texto-prova exige citação e contexto confessional explícito.");
       if (!literal && note.analysis.summary.length > 3000)

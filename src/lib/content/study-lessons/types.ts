@@ -9,6 +9,7 @@ export interface LessonReference {
   perspective: string;
 }
 export interface LessonChapter {
+  readingIds?: readonly string[];
   foundation?: readonly StudyFoundation[];
   id: string;
   title: string;

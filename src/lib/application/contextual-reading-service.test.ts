@@ -256,6 +256,52 @@ describe("contextual reading and profile branch integration", () => {
       "Texto-prova",
     );
   });
+  it("preserves a theological treatise as doctrinal citation, with idempotent publication", async () => {
+    const { adapter } = await source();
+    const pkg = batch();
+    const note = pkg.notes[0]!;
+    note.relationType = "cites";
+    note.referenceRole = "proof-text";
+    note.analysis = {
+      ...analysis,
+      mode: "source-excerpt",
+      summary: note.fragments[0]!.quote,
+      sourceContext: {
+        kind: "theological-treatise",
+        locator: "Questão sintética 1, resposta",
+        sectionPath: ["Questão sintética 1"],
+        traditionLabel: "Tradição sintética",
+      },
+    };
+    expect(await ContextualReadingService.importJson(JSON.stringify(pkg), adapter)).toMatchObject({
+      imported: 1,
+    });
+    expect(await ContextualReadingService.importJson(JSON.stringify(pkg), adapter)).toMatchObject({
+      imported: 0,
+      reused: 1,
+    });
+    const layer = await WorkspacePassageKnowledgeService.load(
+      { bookId: "genesis", chapter: 1 },
+      null,
+      adapter,
+    );
+    const markup = renderToStaticMarkup(
+      createElement(PrivateVerseKnowledge, {
+        bookId: "genesis",
+        chapter: 1,
+        verse: 1,
+        items: layer.items,
+        open: false,
+        onOpenChange() {},
+      }),
+    );
+    expect(markup).toContain("Trecho teológico original");
+    expect(markup).not.toContain("Texto confessional original");
+    note.relationType = "discusses";
+    await expect(ContextualReadingService.importJson(JSON.stringify(pkg), adapter)).rejects.toThrow(
+      "Texto-prova",
+    );
+  });
   it("does not overwrite an existing association with a different relation role", async () => {
     const { adapter } = await source();
     const pkg = batch();

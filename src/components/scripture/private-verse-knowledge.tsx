@@ -320,7 +320,7 @@ export function PrivateLinkCard({
               ? "Trecho de obra de referência · menção bíblica, não comentário direto do versículo."
               : relation.payload.contextualAnalysis.mode === "source-excerpt"
                 ? relation.payload.referenceRole === "proof-text"
-                  ? "Texto confessional original · citação bíblica, não exegese universal."
+                  ? `${relation.payload.contextualAnalysis.sourceContext?.kind === "theological-treatise" ? "Trecho teológico original" : "Texto confessional original"} · citação bíblica, não exegese universal.`
                   : "Comentário original extraído · ligação automática, não revisada por pessoa."
                 : "Síntese contextual assistida por máquina · não revisada por pessoa."}
           </p>

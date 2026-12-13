@@ -27,6 +27,7 @@ import { StudyTopicVideos } from "./study-topic-videos";
 import { CoursePassageReading } from "./course-passages";
 import { StudyFoundation } from "./study-foundation";
 import { CourseAssignedReadings } from "./course-assigned-readings";
+import { ChapterAcervoReadings } from "./chapter-acervo-readings";
 import {
   CourseExternalReferences,
   CourseLibraryInventory,
@@ -388,6 +389,12 @@ function CourseModuleWorkspace({
                   </details>
                 )}
               </section>
+            ))}
+            {currentLesson.acervoReadings && (
+              <ChapterAcervoReadings key={currentLesson.id} {...currentLesson.acervoReadings} />
+            )}
+            {currentLesson.passages?.map((passage) => (
+              <CoursePassageReading key={passage.id} passage={passage} />
             ))}
             <StudyFoundation records={module.foundation ?? []} />
             <label className="course-check">

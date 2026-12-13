@@ -1,5 +1,7 @@
 import type { LessonChapter } from "./types";
 import type { LessonPassage } from "./deepening-passages";
+import { HISTORIC_ACERVO_READINGS } from "./historic-acervo-readings";
+import { HISTORIC_ACERVO_COMMENTARY } from "./historic-acervo-commentary";
 
 const p = (
   label: string,
@@ -22,8 +24,11 @@ const lesson = (
   reflection: string,
 ): LessonChapter => ({
   id: `historic:${id}`,
+  readingIds: HISTORIC_ACERVO_READINGS.filter((reading) =>
+    reading.chapterIds.includes(`historic:${id}`),
+  ).map((reading) => reading.id),
   title,
-  paragraphs,
+  paragraphs: [...paragraphs, ...(HISTORIC_ACERVO_COMMENTARY[id] ?? [])],
   references,
   passages,
   deepening: { analysis, caseStudy, reflection },

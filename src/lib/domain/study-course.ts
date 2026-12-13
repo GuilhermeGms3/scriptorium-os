@@ -15,6 +15,8 @@ export interface CourseSection {
   references: readonly string[];
 }
 export interface CourseLesson {
+  acervoReadings?: { topicId: string; readingIds: readonly string[] };
+  passages?: readonly CoursePassage[];
   id: string;
   title: string;
   sections: readonly CourseSection[];

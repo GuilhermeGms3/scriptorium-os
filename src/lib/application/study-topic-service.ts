@@ -200,11 +200,21 @@ const dependencies: ReadingDependencies = {
       loadCuratedTopicReadings(id),
       thematicReadings(id),
     ]);
+    const items = [
+      ...(selected.status === "fulfilled" ? selected.value.items : []),
+      ...(structured.status === "fulfilled" ? structured.value : []),
+    ];
+    const seen = new Set<string>();
     return {
-      items: [
-        ...(selected.status === "fulfilled" ? selected.value.items : []),
-        ...(structured.status === "fulfilled" ? structured.value : []),
-      ],
+      items: items.filter((item) => {
+        const key =
+          item.source.kind === "private-document" && item.source.unitId
+            ? `${item.source.documentId}:${item.source.unitId}`
+            : item.id;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      }),
       warnings: [
         ...(selected.status === "fulfilled"
           ? selected.value.warnings

@@ -24,7 +24,7 @@ export function commentaryProvenance(item: WorkspacePassageKnowledgeItem): strin
   const kind =
     analysis?.mode === "source-excerpt"
       ? payload.referenceRole === "proof-text"
-        ? `Texto confessional original · ${analysis.sourceContext?.traditionLabel ?? "tradição da fonte"} · citação, não exegese universal`
+        ? `${analysis.sourceContext?.kind === "theological-treatise" ? "Trecho teológico original" : "Texto confessional original"} · ${analysis.sourceContext?.traditionLabel ?? "tradição da fonte"} · citação, não exegese universal`
         : "Comentário original da fonte"
       : analysis
         ? "Síntese contextual assistida"

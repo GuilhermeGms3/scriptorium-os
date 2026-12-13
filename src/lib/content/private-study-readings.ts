@@ -1,3 +1,5 @@
+import { HISTORIC_ACERVO_READINGS } from "./study-lessons/historic-acervo-readings";
+
 /** Editorial locators, not redistributed book text or automatically verified doctrine.
  * Physical pages and extracted-page hashes belong to this exact private edition.
  */
@@ -10,10 +12,12 @@ export interface PrivateStudyReading {
   topics: readonly string[];
   purpose: string;
   notice?: string;
+  selection?: { start: number; end: number };
 }
 
 const SUMMA = "bce9882610a0564144fdd1fb2ced480a1c25a30db48b4cbb004958d16034fbed";
 export const PRIVATE_STUDY_READINGS: readonly PrivateStudyReading[] = [
+  ...HISTORIC_ACERVO_READINGS,
   {
     id: "ware-nicea-first-councils",
     checksum: "6a07e12ae01058d6acaa0a33bd86bda47ba94c689a56173ec24af71905afae5d",
