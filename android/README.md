@@ -1,5 +1,14 @@
 # Scriptorium Android — leitura nativa e kit completo
 
+## Fundamentos cristãos — 0.6.17
+
+- Nova trilha Cristianismo histórico e discernimento: 13 lições, quatro módulos,
+  passagens navegáveis, aprofundamento e fontes localizadas.
+- Guia e lições chegam pelo conteúdo editorial do APK, compatível com o acervo
+  privado já instalado; não precisa transferir novamente os PDFs.
+- Recomendações gerais revisadas; fontes históricas e progresso preservados.
+- Veja [escopo, referências e validação](../docs/content/cristianismo-historico-2026-12-13.md).
+
 ## Leitura compacta e áudio no Menu — 0.6.16
 
 - Trocar a tradução fica somente na lista de livros, antes de escolher livro/capítulo.

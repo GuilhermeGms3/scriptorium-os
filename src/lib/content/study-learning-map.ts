@@ -72,6 +72,7 @@ export const STUDY_JOURNEYS: readonly StudyJourney[] = [
 ] as const;
 
 const PATH_POSITIONS: Readonly<Record<string, { x: number; y: number }>> = {
+  "cristianismo-historico": { x: 540, y: 120 },
   "exegese-recepcao": { x: 145, y: 145 },
   "hermeneutica-metodos": { x: 315, y: 96 },
   "trindade-cristologia": { x: 745, y: 92 },
@@ -93,6 +94,7 @@ const JOURNEY_POSITIONS: Readonly<Record<StudyJourneyId, { x: number; y: number 
 };
 
 const SHORT_TITLES: Readonly<Record<string, string>> = {
+  "cristianismo-historico": "Fundamentos cristãos",
   "exegese-recepcao": "Exegese",
   "hermeneutica-metodos": "Hermenêutica",
   "trindade-cristologia": "Cristologia",

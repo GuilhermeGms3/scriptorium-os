@@ -1,5 +1,18 @@
 # Project Memory
 
+## Cristianismo histórico e discernimento — 2026-12-13
+
+- Nova trilha cristianismo-historico/Fundamentos cristãos: quatro módulos, 13 lições
+  historic:*, oito temas da salvação + critérios, Finney, sincretismo, prosperidade
+  e escatologia. 16 referências primárias/oficiais localizadas, exposição PT-BR.
+- Wesley substituído nas recomendações gerais, preservado como tradição e fonte
+  histórica. Sem exclusão de PDFs/comentários, sem OCR ou novos vínculos por verso.
+- Projeção editorial inclui guias no APK; MobileRepository aceita guia atualizado
+  sobre pacote privado antigo. Android0.6.17/code29, sem instalar no celular.
+- 704TS + 14TS após projeção, tsc/lint/build, 100JVM/build/lint passaram; 49avisos
+  Android. QA navegador conferiu nó e justificação/fontes; nó novo bloqueado pelos
+  pré-requisitos do perfil de QA. docs/content/cristianismo-historico-2026-12-13.md.
+
 ## Leitura compacta e áudio no Menu — 2026-11-04
 
 - 0.6.16/code28: troca de tradução somente na lista de livros, oculta na grade de

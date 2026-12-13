@@ -8,6 +8,21 @@ import java.io.File
 import java.time.LocalDate
 
 class ReadingNavigationTest {
+    @Test fun historicGuideAndItsLessonsAreAvailableWithoutAContentReimport() {
+        val labels = JSONObject(java.io.File("reading-labels.json").takeIf { it.exists() }?.readText()
+            ?: java.io.File("../reading-labels.json").readText())
+        val navigation = ReadingNavigation(labels)
+        val guide = requireNotNull(navigation.editorialGuide("guide:cristianismo-historico"))
+        assertEquals("Cristianismo histórico e discernimento", guide.getString("title"))
+        assertTrue(navigation.editorialGuides().any { it.first == "guide:cristianismo-historico" })
+        assertEquals(112, navigation.editorialLessonTitles().size)
+        assertTrue(navigation.editorialLessonTitles().any { it.first == "lesson:study-guide:cristianismo-historico" })
+        val lesson = requireNotNull(navigation.editorialLesson("lesson:study-guide:cristianismo-historico"))
+        assertEquals(13, lesson.objects("chapters").size)
+        assertTrue(lesson.objects("chapters").all { it.objects("passages").isNotEmpty() })
+        guide.put("title", "Editado apenas no teste")
+        assertEquals("Cristianismo histórico e discernimento", navigation.editorialGuide("guide:cristianismo-historico")!!.getString("title"))
+    }
     @Test fun fallGraceCurriculumUsesCatalogRouteKeysAndKeepsLegacyProgressIdentity() {
         val metadata = ReadingNavigation(JSONObject(File("../reading-labels.json").readText()))
         val catalog = metadata.editorialCourses()
@@ -93,7 +108,8 @@ class ReadingNavigationTest {
     @Test fun editorialTreeAndFoundationsReplaceOldPackagePresentationWithoutChangingProgressKeys() {
         val tree = requireNotNull(navigation.studyTree())
         val nodes = tree.objects("nodes").associateBy { it.getString("id") }
-        assertEquals(16, nodes.size)
+        assertEquals(17, nodes.size)
+        assertTrue(nodes.containsKey("path:cristianismo-historico"))
         tree.objects("edges").forEach { edge ->
             assertTrue(nodes.getValue(edge.getString("to")).getInt("x") > nodes.getValue(edge.getString("from")).getInt("x"))
         }
@@ -105,7 +121,7 @@ class ReadingNavigationTest {
         assertEquals("Filosofia", foundation.getString("area"))
         assertTrue(foundation.objects("sources").all { it.has("locator") && it.has("limit") })
         tree.put("nodes", org.json.JSONArray())
-        assertEquals(16, navigation.studyTree()!!.objects("nodes").size)
+        assertEquals(17, navigation.studyTree()!!.objects("nodes").size)
     }
     private val books = listOf("john" to 21, "job" to 42, "jonah" to 4, "1-corinthians" to 16, "psalms" to 150, "genesis" to 50).map { (id, chapters) ->
         mapOf("id" to "work:$id", "book_id" to id, "title" to navigation.book(id)?.getString("title"), "chapters" to "$chapters", "scheme" to "scriptorium-bcv-1")

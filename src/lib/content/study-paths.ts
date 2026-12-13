@@ -15,6 +15,37 @@ export interface StudyPath {
 
 export const STUDY_PATHS: readonly StudyPath[] = [
   {
+    id: "cristianismo-historico",
+    branch: "Teologia",
+    title: "Cristianismo histórico e discernimento",
+    description:
+      "Graça, salvação e vida cristã em fontes patrísticas, católicas, ortodoxas e confessionais. Exame crítico de decisionismo, prosperidade e sincretismos, com critérios e divergências explícitos.",
+    coverage: "partial",
+    resources: [
+      {
+        workId: "work:nicene-creed-325",
+        label: "Credo de Niceia",
+        locator: "Confissão sobre o Filho; comparar recepção posterior",
+      },
+      {
+        workId: "work:chalcedonian-definition",
+        label: "Definição de Calcedônia",
+        locator: "Unidade pessoal e duas naturezas de Cristo",
+      },
+      {
+        workId: "work:aquinas-summa-prima-pars",
+        label: "Suma Teológica I",
+        locator: "Questão 23: predestinação",
+      },
+      {
+        workId: "work:aquinas-summa-prima-secundae",
+        label: "Suma Teológica I–II",
+        locator: "Questões 109–114: graça, justificação e mérito",
+      },
+      { workId: "work:didache", label: "Didaquê", locator: "Capítulos 1–6: os dois caminhos" },
+    ],
+  },
+  {
     id: "exegese-recepcao",
     branch: "Bíblia e interpretação",
     title: "Exegese e história da recepção",

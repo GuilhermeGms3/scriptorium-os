@@ -1,6 +1,7 @@
 import { STUDY_MAP_NODES, STUDY_MAP_EDGES } from "./study-learning-map";
 
 const positions: Readonly<Record<string, readonly [number, number]>> = {
+  "path:cristianismo-historico": [790, 120],
   "study-origin": [90, 380],
   "journey:biblia": [310, 140],
   "journey:teologia": [310, 330],

@@ -43,6 +43,13 @@ fun readingBookCatalog(editions: List<Pair<Edition, List<Row>>>, preferredEditio
 /** Navigation only: actual chapter/verse availability is checked against the selected edition. */
 class ReadingNavigation(private val labels: JSONObject = JSONObject()) {
     fun studyTree(): JSONObject? = labels.optJSONObject("studyTree")?.let { JSONObject(it.toString()) }
+    fun editorialGuide(id: String): JSONObject? = labels.optJSONObject("studyContent")?.optJSONObject("guides")?.optJSONObject(id)?.let { JSONObject(it.toString()) }
+    fun editorialGuides(): List<Pair<String, JSONObject>> = labels.optJSONObject("studyContent")?.optJSONObject("guides")?.let { guides ->
+        guides.keys().asSequence().mapNotNull { key -> editorialGuide(key)?.let { key to it } }.toList()
+    }.orEmpty()
+    fun editorialLessonTitles(): List<Pair<String, String>> = labels.optJSONObject("studyContent")?.optJSONObject("lessons")?.let { lessons ->
+        lessons.keys().asSequence().map { key -> "lesson:$key" to lessons.getJSONObject(key).getString("title") }.toList()
+    }.orEmpty()
     fun editorialLesson(id: String): JSONObject? {
         if (!id.startsWith("lesson:")) return null
         val content = labels.optJSONObject("studyContent") ?: return null

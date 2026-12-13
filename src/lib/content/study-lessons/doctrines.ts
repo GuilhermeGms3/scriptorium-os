@@ -7,15 +7,15 @@ const primer = (family: string, references: string[], ...paragraphs: string[]): 
 });
 const justification = primer(
   "salvation",
-  ["augsburg", "wesley", "westminster"],
+  ["augsburg", "aquinas-justification", "westminster"],
   "Justificação é a linguagem da relação entre justiça, pecado e acolhimento por Deus. Em Paulo, ela aparece em argumentos sobre fé, Lei, promessa e pertencimento ao povo de Deus. A palavra não deve ser lida apenas como uma descrição de melhora moral: o debate também envolve reconhecimento, perdão e a condição de quem é aceito como justo.",
-  "As tradições cristãs divergem na maneira de relacionar declaração de justiça, transformação interior e participação na vida de Cristo. A Confissão de Augsburgo enfatiza a aceitação por causa de Cristo mediante a fé; a tradição metodista distingue justificação e santificação sem romper sua relação. A discussão sobre obras depende dessa diferença de enquadramento: obras como origem do merecimento, como expressão da fé e como dimensão de uma vida transformada não são a mesma afirmação.",
+  "As tradições cristãs divergem na maneira de relacionar declaração de justiça e transformação interior. Augsburgo IV enfatiza aceitação por causa de Cristo mediante a fé; Tomás, na Suma I–II, questão 113, trata também da passagem da injustiça à justiça. Obras como causa de aceitação e como fruto da fé são afirmações distintas. Este fundamento usa fontes históricas e confessionais, sem apagar a divergência entre elas.",
 );
 const sanctification = primer(
   "salvation",
-  ["wesley", "augsburg"],
+  ["augsburg-obedience", "catechism-grace"],
   "Santificação é a linguagem da consagração e da transformação da vida em relação a Deus. Ela envolve tanto pertencimento quanto formação de disposições, ações e relações. Nos textos cristãos, o tema aparece associado ao Espírito, à comunhão e à prática do amor, e não apenas a um aperfeiçoamento individual isolado.",
-  "Há tradições que distinguem uma santificação inicial de um desenvolvimento ao longo da vida. A herança wesleyana enfatiza a graça santificadora e o amor a Deus e ao próximo; outras tradições organizam a discussão de modo diferente. Essa diversidade ajuda a compreender por que termos como perfeição, crescimento e santidade precisam ser explicados em seu contexto, em vez de serem tratados como sinônimos de ausência de limitações humanas.",
+  "Augsburgo VI relaciona a fé aos bons frutos; o Catecismo católico, §§2012–2016, apresenta a vocação à santidade e à caridade. Regras culturais e aparência de rigor não bastam para demonstrar essa transformação. É necessário examinar a relação entre graça, obediência e amor, sem converter disciplina em preço da salvação.",
 );
 const atonement = primer(
   "salvation",
@@ -45,7 +45,7 @@ export const DOCTRINE_PRIMERS: Readonly<Record<string, TopicPrimer>> = {
   ),
   "topic:pneumatology": primer(
     "spirit",
-    ["oca", "pentecostal"],
+    ["oca-spirit", "councils"],
     "Pneumatologia é a reflexão sobre o Espírito Santo. Ela reúne o estudo da linguagem bíblica de sopro e espírito, da formulação trinitária e das afirmações sobre inspiração, dons e santificação. Esses níveis se relacionam sem serem idênticos: um relato de experiência religiosa não é, por si só, uma definição sobre a relação do Espírito com o Pai e o Filho.",
     "A ação do Espírito é interpretada em relação à vida da comunidade e ao testemunho de Cristo. O debate sobre carismas envolve continuidade, diversidade e critérios de discernimento. Tradições pentecostais dão destaque particular a certas experiências, mas não esgotam toda a pneumatologia cristã.",
   ),
@@ -63,7 +63,7 @@ export const DOCTRINE_PRIMERS: Readonly<Record<string, TopicPrimer>> = {
   ),
   "topic:soteriology": primer(
     "salvation",
-    ["augsburg", "mennonite", "wesley"],
+    ["augsburg", "oca-redemption", "aquinas-grace-need"],
     "Soteriologia é o estudo da salvação: de que condição o ser humano é salvo, por quem e para qual forma de vida. Reconciliação, libertação, perdão, cura e participação na vida divina são imagens relacionadas, mas destacam dimensões diferentes. Uma exposição que trate salvação apenas como destino após a morte perde parte desse vocabulário.",
     "O campo envolve a obra de Cristo, a graça, a fé, a liberdade, a Igreja e a transformação da vida. As tradições diferem na organização dessas relações. O debate sobre a iniciativa divina, por exemplo, não é resolvido apenas afirmando que uma comunidade valoriza a graça: a questão é como ela entende essa iniciativa e sua relação com a resposta humana.",
   ),
@@ -81,7 +81,7 @@ export const DOCTRINE_PRIMERS: Readonly<Record<string, TopicPrimer>> = {
   ),
   "topic:eschatology": primer(
     "hope",
-    ["oca", "pentecostal"],
+    ["oca-eternal-life", "westminster"],
     "Escatologia é a reflexão sobre a esperança e a realização final: morte, ressurreição, juízo e renovação da criação. Ela relaciona futuro e presente, porque uma compreensão do destino humano também organiza expectativas, responsabilidade e ação. Não é apenas uma cronologia de acontecimentos futuros.",
     "As interpretações de textos apocalípticos precisam considerar símbolos e gêneros. Um número ou uma visão não funciona necessariamente como previsão técnica que possa ser transferida diretamente para um calendário contemporâneo. Há diferenças entre explicar a imagem no contexto do texto e aplicá-la a uma situação posterior.",
   ),
@@ -123,9 +123,9 @@ export const DOCTRINE_PRIMERS: Readonly<Record<string, TopicPrimer>> = {
   ),
   "doctrine:election": primer(
     "salvation",
-    ["dort", "westminster", "wesley"],
+    ["dort", "westminster", "aquinas-predestination"],
     "Eleição é a linguagem da escolha divina; predestinação trata da relação entre essa escolha e o destino humano. Os debates discutem a iniciativa de Deus, a fé, a liberdade e a perseverança. A doutrina não pode ser reduzida à ideia cotidiana de que tudo acontece por acaso ou de que cada ação humana é irrelevante.",
-    "Na tradição reformada, os Cânones de Dort articulam a eleição em uma controvérsia específica com posições remonstrantes. Tradições wesleyanas organizam de outra maneira a relação entre graça e resposta. O sentido de uma afirmação depende também de a eleição ser tratada individualmente, comunitariamente ou em relação à vocação histórica de um povo.",
+    "Dort e Westminster articulam a eleição no quadro reformado; Tomás examina a predestinação na Suma I, questão 23. A comparação deve esclarecer providência, causas, vontade e responsabilidade, sem tratar toda referência à eleição como fatalismo ou presumir consenso entre as tradições.",
   ),
   "doctrine:baptism": primer(
     "church",

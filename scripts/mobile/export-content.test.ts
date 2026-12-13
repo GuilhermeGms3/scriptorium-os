@@ -4,6 +4,8 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { unzipSync, strFromU8 } from "fflate";
+import { STUDY_GUIDES } from "../../src/lib/content/study-guides";
+import { TOPIC_PRIMERS } from "../../src/lib/content/study-lessons/catalog";
 import {
   MobileManifestSchema,
   fileHash,
@@ -100,10 +102,10 @@ it("exports only publishable contextual comments, preserving source IDs, scheme,
     expect(output.prepare("PRAGMA user_version").get()?.["user_version"]).toBe(2);
     expect(
       output.prepare("SELECT count(*) n FROM reading_catalog WHERE kind='guide'").get()?.["n"],
-    ).toBe(16);
+    ).toBe(STUDY_GUIDES.length);
     expect(
       output.prepare("SELECT count(*) n FROM reading_catalog WHERE kind='lesson'").get()?.["n"],
-    ).toBe(111);
+    ).toBe(STUDY_GUIDES.length + Object.keys(TOPIC_PRIMERS).length);
     const lesson = output
       .prepare("SELECT title,payload_json FROM reading_catalog WHERE id=?")
       .get("lesson:doctrine:trinity");

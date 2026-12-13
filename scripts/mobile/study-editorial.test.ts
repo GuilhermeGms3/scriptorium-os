@@ -3,11 +3,15 @@ import { buildStudyEditorial } from "./study-editorial";
 import { THEOLOGY_FORMATION } from "./theology-formation";
 import { KNOWING_GOD_COURSE } from "../../src/lib/content/study-courses/knowing-god";
 import baseline from "./study-progress-baseline.json";
+import { STUDY_GUIDES } from "../../src/lib/content/study-guides";
+import { PORTUGUESE_KNOWLEDGE_LABELS } from "../../src/lib/content/knowledge-presentation";
 
 describe("conteúdo editorial móvel sem reimportação do acervo", () => {
   it("entrega todas as aulas e capítulos resolvíveis, com aprofundamento e referências válidas", () => {
     const content = buildStudyEditorial();
-    expect(Object.keys(content.lessons)).toHaveLength(111);
+    expect(Object.keys(content.lessons)).toHaveLength(
+      Object.keys(PORTUGUESE_KNOWLEDGE_LABELS).length + STUDY_GUIDES.length,
+    );
     const references = new Set(content.references.map((r) => r.id));
     for (const lesson of Object.values(content.lessons)) {
       for (const id of lesson.chapterIds) {

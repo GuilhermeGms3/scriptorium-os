@@ -27,6 +27,7 @@ export function buildStudyEditorial() {
     }
   }
   return {
+    guides: Object.fromEntries(STUDY_GUIDES.map((guide) => [`guide:${guide.id}`, guide])),
     lessons,
     chapters,
     references: LESSON_REFERENCES,

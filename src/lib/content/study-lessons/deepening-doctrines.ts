@@ -13,7 +13,7 @@ const justification = d(
 const sanctification = d(
   "Santificação envolve direção da vida e formação de hábitos, não apenas momentos de intensidade religiosa. Diferencie consagração, crescimento moral e consumação: podem ser articulados, mas respondem a perguntas diferentes. A linguagem de santidade também é comunitária; relações injustas não deixam de importar porque alguém descreve uma experiência interior de proximidade com Deus.",
   "Em Romanos 6:1–14, acompanhe a objeção inicial e a relação entre união com Cristo e ação concreta. Compare Gálatas 5:13–26, observando liberdade, serviço e fruto do Espírito. Não transforme uma lista de virtudes em instrumento para diagnosticar a vida espiritual de outras pessoas sem conhecer seu contexto.",
-  "Explique uma relação entre graça e prática usando as duas unidades. Distinga o que o texto afirma da disciplina pessoal que você propõe adotar. Ao consultar uma fonte wesleyana ou luterana, registre como ela relaciona justificação e santificação e qual problema a distinção procura resolver.",
+  "Explique uma relação entre graça e prática usando as duas unidades. Distinga o que o texto afirma da disciplina pessoal que você propõe adotar. Compare Augsburgo VI com o Catecismo, §§2012–2016, registrando como relacionam fé, obediência e santidade sem pressupor identidade doutrinária.",
 );
 
 export const DOCTRINE_DEEPENING: Readonly<Record<string, DeepStudy>> = {
@@ -67,9 +67,12 @@ export const DOCTRINE_DEEPENING: Readonly<Record<string, DeepStudy>> = {
     "Leia 1 Coríntios 15:12–28 e Apocalipse 21:1–8. Identifique argumento numa unidade e visão na outra. Compare o que cada texto permite dizer sobre vida, morte e esperança. A diferença de gênero impede tratar todos os detalhes como peças de um calendário técnico.",
     "Formule uma tese sobre esperança cristã com uma evidência de cada unidade. Identifique qual parte é interpretação simbólica e qual é implicação ética. Registre uma questão sobre a qual as tradições divergem e deixe explícita a fonte de sua própria apresentação.",
   ),
-  "topic:atonement": atonement, "doctrine:atonement": atonement,
-  "topic:justification": justification, "doctrine:justification": justification,
-  "topic:sanctification": sanctification, "doctrine:sanctification": sanctification,
+  "topic:atonement": atonement,
+  "doctrine:atonement": atonement,
+  "topic:justification": justification,
+  "doctrine:justification": justification,
+  "topic:sanctification": sanctification,
+  "doctrine:sanctification": sanctification,
   "doctrine:trinity": d(
     "A doutrina trinitária relaciona unidade de Deus, distinção entre Pai, Filho e Espírito e atribuição de divindade. Não se trata de somar três exemplares de uma espécie. Pessoa, nesse vocabulário, não pode ser simplesmente igualada à noção moderna de indivíduo independente. Analogias de água, família ou partes de um objeto esclarecem um aspecto e podem distorcer outros.",
     "Compare Mateus 28:16–20 e 2 Coríntios 13:11–13, reconhecendo comissão e bênção. Identifique os termos do texto antes de apresentar uma formulação posterior. Depois, observe no credo niceno a distinção entre afirmações sobre o Pai, o Filho e o Espírito. Relacionar as fontes exige um argumento de recepção.",
@@ -98,7 +101,7 @@ export const DOCTRINE_DEEPENING: Readonly<Record<string, DeepStudy>> = {
   "doctrine:election": d(
     "Eleição envolve a iniciativa de Deus e a relação entre povo, pessoa, finalidade e resposta. Uma tese sobre o destino de indivíduos não deve ser automaticamente inserida em toda passagem sobre a escolha de uma comunidade. O debate também requer distinguir conhecer antecipadamente, querer, permitir e causar: esses verbos não resolvem sozinhos a questão.",
     "Em Efésios 1:3–14, observe a linguagem coletiva, a relação com Cristo e as finalidades apresentadas. Leia Romanos 9–11 como uma discussão extensa antes de selecionar um exemplo isolado. Uma conclusão sobre eleição precisa explicar qual problema o autor enfrenta e o alcance de sua resposta.",
-    "Compare Dort e uma exposição wesleyana em uma pergunta: como se relacionam iniciativa divina e resposta humana? Registre os argumentos de cada fonte. Reconstrua uma objeção que seus defensores reconheceriam como séria, evitando traduzir a divergência simplesmente como uma tradição crê na graça e outra não.",
+    "Compare Dort e a Suma I, questão 23, em uma pergunta: como se relacionam iniciativa divina, causas e resposta humana? Registre os argumentos de cada fonte. Reconstrua uma objeção séria, evitando traduzir a divergência simplesmente como uma tradição crê na graça e outra não.",
   ),
   "doctrine:baptism": d(
     "O estudo do batismo precisa distinguir destinatário, forma, promessa, vínculo comunitário e eficácia. A discordância sobre batismo infantil não resume todas as diferenças. Duas comunidades podem praticar a imersão e interpretá-la de maneiras diferentes, ou afirmar a ação da graça usando explicações distintas sobre a relação entre rito e fé.",

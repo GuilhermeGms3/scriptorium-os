@@ -169,14 +169,16 @@ class MobileRepository(private val store: ContentPackageStore, val navigation: R
         else db.rows("SELECT payload_json FROM personal_seed WHERE id='desktop-personal-v1'").firstOrNull()?.get("payload_json")
     }
     fun catalog(kind: String): List<Row> = (content { it.rows("SELECT id,kind,title FROM reading_catalog WHERE kind=? ORDER BY title", listOf(kind)) } +
-        if (kind == "course") (listOfNotNull(navigation.formation(), navigation.discovery()) + navigation.editorialCourses()).map { mapOf("id" to it.getString("id"), "kind" to "course", "title" to it.getString("title")) } else emptyList())
+        if (kind == "course") (listOfNotNull(navigation.formation(), navigation.discovery()) + navigation.editorialCourses()).map { mapOf("id" to it.getString("id"), "kind" to "course", "title" to it.getString("title")) }
+        else if (kind == "guide") navigation.editorialGuides().map { (id, guide) -> mapOf("id" to id, "kind" to "guide", "title" to guide.getString("title")) }
+        else if (kind == "lesson") navigation.editorialLessonTitles().map { (id, title) -> mapOf("id" to id, "kind" to "lesson", "title" to title) } else emptyList())
         .distinctBy { it.text("id") }
         .map { row ->
             val course = if (kind == "course") navigation.editorialCourse(row.text("id")) ?: navigation.discovery()?.takeIf { it.getString("id") == row.text("id") } ?: navigation.formation(row.text("id")) else null
             row + ("title" to (course?.getString("title") ?: navigation.topic(row.text("id").removePrefix("lesson:"), row.text("title"))))
         }
         .sortedBy { it.text("title") }
-    fun catalogItem(id: String): JSONObject? = ((if (id == "study-map") navigation.studyTree() else null) ?: navigation.editorialLesson(id) ?: navigation.editorialCourse(id) ?: navigation.discovery()?.takeIf { it.getString("id") == id } ?: navigation.formation(id)
+    fun catalogItem(id: String): JSONObject? = ((if (id == "study-map") navigation.studyTree() else null) ?: navigation.editorialGuide(id) ?: navigation.editorialLesson(id) ?: navigation.editorialCourse(id) ?: navigation.discovery()?.takeIf { it.getString("id") == id } ?: navigation.formation(id)
         ?: content { it.rows("SELECT payload_json FROM reading_catalog WHERE id=?", listOf(id)).firstOrNull()?.get("payload_json")?.let(::JSONObject) })?.also { json ->
         if (id.startsWith("lesson:")) {
             val title = navigation.topic(id.removePrefix("lesson:"), json.optString("title"))

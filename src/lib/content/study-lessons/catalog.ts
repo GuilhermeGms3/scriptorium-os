@@ -8,6 +8,7 @@ import { chapter, type LessonChapter, type StudyLesson } from "./types";
 import { TOPIC_DEEPENING, chapterDeepening } from "./deepening";
 import { DEEPENING_PASSAGES } from "./deepening-passages";
 import { chapterFoundation } from "./foundations-metadata";
+import { HISTORIC_CHRISTIANITY_CHAPTERS } from "./historic-christianity";
 import {
   COUNCIL_STUDY_CHAPTERS,
   CONFESSIONAL_STUDY_CHAPTERS,
@@ -25,8 +26,10 @@ const FAMILIES: Readonly<Record<string, readonly LessonChapter[]>> = {
   reading: READING_CHAPTERS,
   theology: THEOLOGY_CHAPTERS,
   ...TEACHING_CHAPTERS,
+  "historic-christianity": HISTORIC_CHRISTIANITY_CHAPTERS,
 };
 const GUIDE_FAMILIES: Readonly<Record<string, readonly string[]>> = {
+  "cristianismo-historico": ["historic-christianity"],
   teologia: ["theology", "christology", "salvation", "history"],
   "biblia-interpretacao": ["reading"],
   "teologia-sistematica": [
@@ -97,7 +100,8 @@ export function lessonForTopic(topic: { id: string; title: string }): StudyLesso
         item.id === `overview:${topic.id}` ? DEEPENING_PASSAGES[topic.id] : undefined;
       return {
         ...item,
-        foundation: chapterFoundation(item.id.replace(/^overview:/, ""), item.references),
+        foundation:
+          item.foundation ?? chapterFoundation(item.id.replace(/^overview:/, ""), item.references),
         ...(deepening ? { deepening } : {}),
         ...(passages ? { passages } : {}),
       };

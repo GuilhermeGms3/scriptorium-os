@@ -33,8 +33,9 @@ class BundledLibraryTest {
         val repository = MobileRepository(store)
         assertEquals(57, repository.documents().size)
         assertEquals(47707, repository.documents().sumOf { it.number("pages") })
-        assertEquals(16, repository.catalog("guide").size)
-        assertEquals(111, repository.catalog("lesson").size)
+        assertEquals(17, repository.catalog("guide").size)
+        assertEquals(112, repository.catalog("lesson").size)
+        assertEquals(13, repository.catalogItem("lesson:study-guide:cristianismo-historico")!!.objects("chapters").size)
         assertEquals(52, requireNotNull(repository.catalogItem("nag-hammadi")).objects("texts").size)
         assertTrue(repository.primaryWorks().any { it["chapters"].isNullOrEmpty() })
         val edition = repository.editions().first { it.id == "biblia-livre-n4-2025.1.0" }

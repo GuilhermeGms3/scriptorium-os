@@ -1973,22 +1973,6 @@
       "chapters": 22,
       "works": [
         {
-          "workId": "work:origen-commentary-john-books-1-2",
-          "label": "Orígenes sobre João I–II"
-        },
-        {
-          "workId": "work:didache",
-          "label": "Didaquê"
-        },
-        {
-          "workId": "work:first-clement",
-          "label": "1 Clemente"
-        },
-        {
-          "workId": "work:augustine-confessions",
-          "label": "Confissões de Agostinho"
-        },
-        {
           "workId": "work:nicene-creed-325",
           "label": "Credo de Niceia"
         },
@@ -2001,12 +1985,28 @@
           "label": "Suma Teológica I"
         },
         {
-          "workId": "work:aquinas-summa-tertia-pars",
-          "label": "Suma Teológica III"
-        },
-        {
           "workId": "work:aquinas-summa-prima-secundae",
           "label": "Suma Teológica I–II"
+        },
+        {
+          "workId": "work:didache",
+          "label": "Didaquê"
+        },
+        {
+          "workId": "work:origen-commentary-john-books-1-2",
+          "label": "Orígenes sobre João I–II"
+        },
+        {
+          "workId": "work:first-clement",
+          "label": "1 Clemente"
+        },
+        {
+          "workId": "work:augustine-confessions",
+          "label": "Confissões de Agostinho"
+        },
+        {
+          "workId": "work:aquinas-summa-tertia-pars",
+          "label": "Suma Teológica III"
         },
         {
           "workId": "work:aquinas-summa-secunda-secundae",
@@ -2055,12 +2055,17 @@
           "label": "Suma Teológica I"
         },
         {
-          "workId": "work:aquinas-summa-tertia-pars",
-          "label": "Suma Teológica III"
-        },
-        {
           "workId": "work:aquinas-summa-prima-secundae",
           "label": "Suma Teológica I–II"
+        },
+        {
+          "workId": "work:didache",
+          "label": "Didaquê",
+          "locator": "Capítulos 1–6: os dois caminhos"
+        },
+        {
+          "workId": "work:aquinas-summa-tertia-pars",
+          "label": "Suma Teológica III"
         },
         {
           "workId": "work:aquinas-summa-secunda-secundae",
@@ -2103,6 +2108,38 @@
         {
           "workId": "work:gospel-thomas-coptic",
           "label": "Evangelho de Tomé em copta"
+        }
+      ]
+    },
+    "study-guide:cristianismo-historico": {
+      "family": "guides",
+      "supportGuide": "cristianismo-historico",
+      "chapters": 13,
+      "works": [
+        {
+          "workId": "work:nicene-creed-325",
+          "label": "Credo de Niceia",
+          "locator": "Confissão sobre o Filho; comparar recepção posterior"
+        },
+        {
+          "workId": "work:chalcedonian-definition",
+          "label": "Definição de Calcedônia",
+          "locator": "Unidade pessoal e duas naturezas de Cristo"
+        },
+        {
+          "workId": "work:aquinas-summa-prima-pars",
+          "label": "Suma Teológica I",
+          "locator": "Questão 23: predestinação"
+        },
+        {
+          "workId": "work:aquinas-summa-prima-secundae",
+          "label": "Suma Teológica I–II",
+          "locator": "Questões 109–114: graça, justificação e mérito"
+        },
+        {
+          "workId": "work:didache",
+          "label": "Didaquê",
+          "locator": "Capítulos 1–6: os dois caminhos"
         }
       ]
     },
@@ -2245,22 +2282,6 @@
       ],
       "works": [
         {
-          "workId": "work:origen-commentary-john-books-1-2",
-          "label": "Orígenes sobre João I–II"
-        },
-        {
-          "workId": "work:didache",
-          "label": "Didaquê"
-        },
-        {
-          "workId": "work:first-clement",
-          "label": "1 Clemente"
-        },
-        {
-          "workId": "work:augustine-confessions",
-          "label": "Confissões de Agostinho"
-        },
-        {
           "workId": "work:nicene-creed-325",
           "label": "Credo de Niceia"
         },
@@ -2273,12 +2294,28 @@
           "label": "Suma Teológica I"
         },
         {
-          "workId": "work:aquinas-summa-tertia-pars",
-          "label": "Suma Teológica III"
-        },
-        {
           "workId": "work:aquinas-summa-prima-secundae",
           "label": "Suma Teológica I–II"
+        },
+        {
+          "workId": "work:didache",
+          "label": "Didaquê"
+        },
+        {
+          "workId": "work:origen-commentary-john-books-1-2",
+          "label": "Orígenes sobre João I–II"
+        },
+        {
+          "workId": "work:first-clement",
+          "label": "1 Clemente"
+        },
+        {
+          "workId": "work:augustine-confessions",
+          "label": "Confissões de Agostinho"
+        },
+        {
+          "workId": "work:aquinas-summa-tertia-pars",
+          "label": "Suma Teológica III"
         },
         {
           "workId": "work:aquinas-summa-secunda-secundae",
@@ -2314,9 +2351,9 @@
     "teologia-sistematica": {
       "title": "Teologia sistemática",
       "keywords": [
+        "graça",
         "trindade",
-        "salvação",
-        "escatologia"
+        "salvação"
       ],
       "works": [
         {
@@ -2332,12 +2369,17 @@
           "label": "Suma Teológica I"
         },
         {
-          "workId": "work:aquinas-summa-tertia-pars",
-          "label": "Suma Teológica III"
-        },
-        {
           "workId": "work:aquinas-summa-prima-secundae",
           "label": "Suma Teológica I–II"
+        },
+        {
+          "workId": "work:didache",
+          "label": "Didaquê",
+          "locator": "Capítulos 1–6: os dois caminhos"
+        },
+        {
+          "workId": "work:aquinas-summa-tertia-pars",
+          "label": "Suma Teológica III"
         },
         {
           "workId": "work:aquinas-summa-secunda-secundae",
@@ -2383,6 +2425,53 @@
         {
           "workId": "work:gospel-thomas-coptic",
           "label": "Evangelho de Tomé em copta"
+        }
+      ]
+    },
+    "cristianismo-historico": {
+      "title": "Cristianismo histórico e discernimento",
+      "keywords": [
+        "graça",
+        "justificação",
+        "santificação",
+        "redenção",
+        "predestinação",
+        "regeneração",
+        "livre-arbítrio",
+        "glorificação",
+        "Agostinho",
+        "Suma",
+        "Catecismo",
+        "Westminster",
+        "Augsburgo",
+        "Ware",
+        "sincretismo"
+      ],
+      "works": [
+        {
+          "workId": "work:nicene-creed-325",
+          "label": "Credo de Niceia",
+          "locator": "Confissão sobre o Filho; comparar recepção posterior"
+        },
+        {
+          "workId": "work:chalcedonian-definition",
+          "label": "Definição de Calcedônia",
+          "locator": "Unidade pessoal e duas naturezas de Cristo"
+        },
+        {
+          "workId": "work:aquinas-summa-prima-pars",
+          "label": "Suma Teológica I",
+          "locator": "Questão 23: predestinação"
+        },
+        {
+          "workId": "work:aquinas-summa-prima-secundae",
+          "label": "Suma Teológica I–II",
+          "locator": "Questões 109–114: graça, justificação e mérito"
+        },
+        {
+          "workId": "work:didache",
+          "label": "Didaquê",
+          "locator": "Capítulos 1–6: os dois caminhos"
         }
       ]
     },
@@ -5204,12 +5293,12 @@
                 "title": "Graça, fé, justificação e transformação",
                 "paragraphs": [
                   "Graça designa a iniciativa e o dom de Deus, não apenas uma recompensa por realizações humanas. As tradições cristãs discutem como essa iniciativa se relaciona com fé, liberdade, obras e vida comunitária. A divergência não pode ser resumida corretamente pela oposição entre pessoas que valorizam graça e pessoas que não a valorizam.",
-                  "Na linguagem luterana da Confissão de Augsburgo, a justificação é apresentada como acolhimento por causa de Cristo mediante a fé, e não como conquista por mérito próprio. A tradição reformada também enfatiza a iniciativa divina e desenvolve discussões próprias sobre eleição e perseverança. Na apresentação wesleyana, graça preveniente, justificadora e santificadora descrevem dimensões da ação de Deus que antecede, acolhe e transforma a pessoa.",
+                  "Augsburgo IV apresenta acolhimento por causa de Cristo mediante a fé; a tradição reformada desenvolve eleição e perseverança. Tomás, na Suma I–II, questões 109–113, examina necessidade, natureza e efeitos da graça. Essas fontes sustentam uma comparação histórica que distingue justificação e transformação sem reduzir a salvação a decisão pública ou desempenho religioso.",
                   "Justificação e santificação são relacionadas de maneiras diferentes. A primeira pode enfatizar perdão, aceitação ou justiça; a segunda trata da transformação da vida. Confundir os termos impede perceber a questão real: como uma nova relação com Deus se relaciona com mudança de hábitos, amor ao próximo e ação ética. A distinção organiza o debate sem afirmar que essas dimensões sejam separáveis na experiência."
                 ],
                 "references": [
                   "augsburg",
-                  "wesley",
+                  "aquinas-grace-need",
                   "dort"
                 ]
               },
@@ -5221,7 +5310,7 @@
                 ],
                 "references": [
                   "augsburg",
-                  "wesley",
+                  "aquinas-grace-need",
                   "dort"
                 ]
               },
@@ -5233,7 +5322,7 @@
                 ],
                 "references": [
                   "augsburg",
-                  "wesley",
+                  "aquinas-grace-need",
                   "dort"
                 ]
               },
@@ -5245,7 +5334,7 @@
                 ],
                 "references": [
                   "augsburg",
-                  "wesley",
+                  "aquinas-grace-need",
                   "dort"
                 ]
               }
@@ -5370,7 +5459,7 @@
                 ],
                 "references": [
                   "oca-spirit",
-                  "pentecostal"
+                  "councils"
                 ]
               },
               {
@@ -5381,7 +5470,7 @@
                 ],
                 "references": [
                   "oca-spirit",
-                  "pentecostal"
+                  "councils"
                 ]
               },
               {
@@ -5392,7 +5481,7 @@
                 ],
                 "references": [
                   "oca-spirit",
-                  "pentecostal"
+                  "councils"
                 ]
               },
               {
@@ -5403,7 +5492,7 @@
                 ],
                 "references": [
                   "oca-spirit",
-                  "pentecostal"
+                  "councils"
                 ]
               }
             ]
@@ -5422,7 +5511,7 @@
                 ],
                 "references": [
                   "oca",
-                  "pentecostal",
+                  "augsburg",
                   "councils"
                 ]
               },
@@ -5434,7 +5523,7 @@
                 ],
                 "references": [
                   "oca",
-                  "pentecostal",
+                  "augsburg",
                   "councils"
                 ]
               },
@@ -5446,7 +5535,7 @@
                 ],
                 "references": [
                   "oca",
-                  "pentecostal",
+                  "augsburg",
                   "councils"
                 ]
               },
@@ -5458,7 +5547,7 @@
                 ],
                 "references": [
                   "oca",
-                  "pentecostal",
+                  "augsburg",
                   "councils"
                 ]
               }
@@ -5850,8 +5939,8 @@
                   "Ressurreição não é simplesmente outro nome para sobrevivência da alma. A esperança cristã clássica envolve a pessoa e a superação da morte. Juízo final, por sua vez, articula responsabilidade e justiça. As tradições discutem a natureza dessa realização e a relação entre imagens bíblicas e formulações conceituais."
                 ],
                 "references": [
-                  "oca",
-                  "pentecostal",
+                  "oca-judgment",
+                  "westminster",
                   "anglican"
                 ]
               },
@@ -5862,8 +5951,8 @@
                   "Esperança final, expectativa de acontecimentos e linguagem apocalíptica não são a mesma tarefa. A escatologia também pergunta pelo sentido da morte, do juízo e da renovação da criação. Uma interpretação ganha força quando explica imagens dentro da obra e sua função para os destinatários, em vez de depender de semelhanças vagas com notícias recentes."
                 ],
                 "references": [
-                  "oca",
-                  "pentecostal",
+                  "oca-judgment",
+                  "westminster",
                   "anglican"
                 ]
               },
@@ -5874,8 +5963,8 @@
                   "Leia 1 Coríntios 15:12–28 e Apocalipse 21:1–8. Identifique argumento numa unidade e visão na outra. Compare o que cada texto permite dizer sobre vida, morte e esperança. A diferença de gênero impede tratar todos os detalhes como peças de um calendário técnico."
                 ],
                 "references": [
-                  "oca",
-                  "pentecostal",
+                  "oca-judgment",
+                  "westminster",
                   "anglican"
                 ]
               },
@@ -5886,8 +5975,8 @@
                   "Formule uma tese sobre esperança cristã com uma evidência de cada unidade. Identifique qual parte é interpretação simbólica e qual é implicação ética. Registre uma questão sobre a qual as tradições divergem e deixe explícita a fonte de sua própria apresentação."
                 ],
                 "references": [
-                  "oca",
-                  "pentecostal",
+                  "oca-judgment",
+                  "westminster",
                   "anglican"
                 ]
               }
@@ -6178,6 +6267,102 @@
       }
     ],
     "references": [
+      {
+        "id": "aquinas-grace-need",
+        "title": "Tomás de Aquino — Suma I–II, questão 109: necessidade da graça",
+        "url": "https://www.newadvent.org/summa/2109.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.109, artigos 1–10"
+      },
+      {
+        "id": "aquinas-grace-nature",
+        "title": "Tomás de Aquino — Suma I–II, questão 110: natureza da graça",
+        "url": "https://www.newadvent.org/summa/2110.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.110, artigos 1–4"
+      },
+      {
+        "id": "aquinas-justification",
+        "title": "Tomás de Aquino — Suma I–II, questão 113: justificação",
+        "url": "https://www.newadvent.org/summa/2113.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.113, especialmente artigos 1–6"
+      },
+      {
+        "id": "aquinas-predestination",
+        "title": "Tomás de Aquino — Suma I, questão 23: predestinação",
+        "url": "https://www.newadvent.org/summa/1023.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.23, artigos 1–8"
+      },
+      {
+        "id": "augustine-grace-will",
+        "title": "Agostinho — A graça e o livre-arbítrio",
+        "url": "https://www.newadvent.org/fathers/1510.htm",
+        "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 2–5 e 16–17"
+      },
+      {
+        "id": "augustine-spirit-letter",
+        "title": "Agostinho — O espírito e a letra",
+        "url": "https://www.newadvent.org/fathers/1502.htm",
+        "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 3–5 e 21–22"
+      },
+      {
+        "id": "catechism-grace",
+        "title": "Catecismo católico — graça, justificação e santidade, §§1987–2029",
+        "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html",
+        "perspective": "Autodescrição magisterial católica em português; não consenso de todas as tradições"
+      },
+      {
+        "id": "catechism-freedom",
+        "title": "Catecismo católico — liberdade, §§1730–1742",
+        "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html",
+        "perspective": "Autodescrição magisterial católica em português; responsabilidade e liberdade"
+      },
+      {
+        "id": "catechism-worship",
+        "title": "Catecismo católico — superstição, idolatria e magia, §§2110–2117",
+        "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html",
+        "perspective": "Critério doutrinário católico em português; não prova de genealogia histórica entre religiões"
+      },
+      {
+        "id": "augsburg-justification",
+        "title": "Confissão de Augsburgo IV — justificação",
+        "url": "https://bookofconcord.org/augsburg-confession/of-justification/",
+        "perspective": "Fonte confessional luterana; tradução inglesa; artigo IV"
+      },
+      {
+        "id": "augsburg-obedience",
+        "title": "Confissão de Augsburgo VI — nova obediência",
+        "url": "https://bookofconcord.org/augsburg-confession/of-new-obedience/",
+        "perspective": "Fonte confessional luterana; tradução inglesa; artigo VI"
+      },
+      {
+        "id": "augsburg-free-will",
+        "title": "Confissão de Augsburgo XVIII — livre-arbítrio",
+        "url": "https://bookofconcord.org/augsburg-confession/of-free-will/",
+        "perspective": "Fonte confessional luterana; tradução inglesa; artigo XVIII"
+      },
+      {
+        "id": "oca-redemption",
+        "title": "The Orthodox Faith — Redenção",
+        "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/redemption",
+        "perspective": "Exposição ortodoxa bizantina da OCA em inglês; entrega de Cristo e salvação"
+      },
+      {
+        "id": "oca-eternal-life",
+        "title": "The Orthodox Faith — Vida eterna",
+        "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/eternal-life",
+        "perspective": "Exposição ortodoxa bizantina da OCA em inglês; comunhão e esperança"
+      },
+      {
+        "id": "finney-regeneration",
+        "title": "Finney — Systematic Theology, Lecture XXVIII: Regeneration",
+        "url": "https://www.ccel.org/ccel/finney/theology.iv.xxvii.html",
+        "perspective": "Objeto de crítica documental; teorias da regeneração; não recomendação normativa"
+      },
+      {
+        "id": "finney-evidence",
+        "title": "Finney — Systematic Theology, Lecture XXIX: Evidences of Regeneration",
+        "url": "https://www.ccel.org/ccel/finney/theology.iv.xxviii.html",
+        "perspective": "Objeto de crítica documental; evidências da regeneração; não recomendação normativa"
+      },
       {
         "id": "oca-councils",
         "title": "Os concílios — The Orthodox Faith",
@@ -7311,6 +7496,1527 @@
     ]
   },
   "studyContent": {
+    "guides": {
+      "guide:teologia": {
+        "id": "teologia",
+        "title": "Teologia",
+        "introduction": "Um percurso panorâmico para estudar textos, doutrinas, história e métodos. Comece pelas perguntas fundamentais, escolha uma área e desenvolva uma investigação apoiada em fontes. Este roteiro não pressupõe adesão a uma tradição religiosa.",
+        "keywords": [
+          "teologia",
+          "doutrina",
+          "theology"
+        ],
+        "modules": [
+          {
+            "title": "Fundamentos: o que significa estudar teologia?",
+            "explanation": "Diferencie teologia bíblica, sistemática, histórica, prática e filosofia da religião. Defina sua pergunta e explicite método e postura epistemológica. Uma descrição histórica, uma defesa confessional e uma avaliação filosófica não são a mesma tarefa.",
+            "questions": [
+              "Qual pergunta desejo investigar e que tipo de resposta seria adequada?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Bibliologia e interpretação",
+            "explanation": "Investigue transmissão, edição, cânon, tradução e gêneros literários. Aprenda a citar a edição e a distinguir texto, variante e interpretação. Use os guias de exegese e hermenêutica para praticar com uma passagem delimitada.",
+            "questions": [
+              "Como a escolha de edição e método interfere na investigação?"
+            ],
+            "passages": [
+              {
+                "book": "luke",
+                "chapter": 1,
+                "label": "Lucas 1"
+              }
+            ]
+          },
+          {
+            "title": "Deus, criação e condição humana",
+            "explanation": "Organize as perguntas sobre atributos divinos, criação, providência, humanidade e mal. Distinga argumento filosófico e leitura de uma passagem. Compare hipóteses teístas e não confessionais pelas razões apresentadas, não por rótulos.",
+            "questions": [
+              "Que premissas sustentam a posição e que objeções continuam abertas?"
+            ],
+            "passages": [
+              {
+                "book": "genesis",
+                "chapter": 1,
+                "label": "Gênesis 1"
+              },
+              {
+                "book": "job",
+                "chapter": 38,
+                "label": "Jó 38"
+              }
+            ]
+          },
+          {
+            "title": "Cristianismo histórico e discernimento",
+            "explanation": "Leia credos e confissões como fontes identificadas. Distinga ortodoxia doutrinária e Igreja Ortodoxa; registre os acordos e as divergências entre católicos, ortodoxos e protestantes confessionais.",
+            "questions": [
+              "Qual padrão permite chamar uma tese de incompatível com a fé professada?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 15,
+                "label": "1 Coríntios 15"
+              }
+            ]
+          },
+          {
+            "title": "Exegese e história da recepção",
+            "explanation": "Leia a unidade literária antes de isolar um versículo. Registre repetições, conectivos, personagens e mudanças de assunto. Compare traduções e consulte o original sem deduzir o sentido de uma palavra apenas de sua raiz.",
+            "questions": [
+              "Que observações consigo demonstrar no texto, antes de consultar um comentário?"
+            ],
+            "passages": [
+              {
+                "book": "mark",
+                "chapter": 4,
+                "label": "Marcos 4"
+              }
+            ]
+          },
+          {
+            "title": "Patrística e cristianismo antigo",
+            "explanation": "Comece por autoria atribuída, datação proposta, gênero e transmissão. Diferencie a época do autor da época do manuscrito e da tradução que você lê. Evite tratar a literatura patrística como uma única voz.",
+            "questions": [
+              "O que sei sobre a origem desta obra e com qual evidência?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Trindade e cristologia",
+            "explanation": "Observe títulos, ações e relações atribuídos a Deus, a Jesus e ao Espírito em seus contextos literários. Uma formulação doutrinária posterior e uma observação gramatical são objetos distintos, mesmo quando relacionados.",
+            "questions": [
+              "Quais são os dados textuais e quais são minhas conclusões doutrinárias?"
+            ],
+            "passages": [
+              {
+                "book": "john",
+                "chapter": 1,
+                "label": "João 1"
+              },
+              {
+                "book": "philippians",
+                "chapter": 2,
+                "label": "Filipenses 2"
+              }
+            ]
+          },
+          {
+            "title": "Ética, virtudes e soteriologia",
+            "explanation": "Mapeie como os textos descrevem pecado, reconciliação, libertação, redenção e vida. Essas imagens podem coexistir; não as reduza previamente a um único mecanismo. Separe o vocabulário da passagem da classificação de uma tradição.",
+            "questions": [
+              "De que problema o autor diz que as pessoas precisam ser salvas?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 5,
+                "label": "Romanos 5"
+              },
+              {
+                "book": "ephesians",
+                "chapter": 2,
+                "label": "Efésios 2"
+              }
+            ]
+          },
+          {
+            "title": "Nag Hammadi e cristianismos antigos",
+            "explanation": "Organize a identificação em coleção, códice, tratado e unidade textual. Nag Hammadi não é um único livro. Separe a data do testemunho material das hipóteses sobre composição e não confunda catálogo bibliográfico com texto disponível.",
+            "questions": [
+              "Qual testemunho, edição e idioma estou realmente consultando?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Eclesiologia e práticas comunitárias",
+            "explanation": "Compare imagens de corpo, assembleia e povo com textos sobre ministérios e autoridade. Não projete automaticamente estruturas atuais sobre documentos antigos. Anote a escala da afirmação: comunidade local, autor ou tradição.",
+            "questions": [
+              "O texto descreve uma prática local ou estabelece uma norma?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 12,
+                "label": "1 Coríntios 12"
+              }
+            ]
+          },
+          {
+            "title": "Escatologia",
+            "explanation": "Compare os contextos de esperança e ressurreição sem reunir previamente todas as passagens em um único cronograma. Registre o problema pastoral, narrativo ou argumentativo de cada unidade.",
+            "questions": [
+              "O que cada passagem procura responder aos seus destinatários?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 15,
+                "label": "1 Coríntios 15"
+              },
+              {
+                "book": "daniel",
+                "chapter": 12,
+                "label": "Daniel 12"
+              }
+            ]
+          },
+          {
+            "title": "Pneumatologia",
+            "explanation": "Observe cada ocorrência em seu contexto antes de aplicar uma formulação sistemática. Distinga uso lexical, imagem literária e afirmação doutrinária; a variedade de usos de uma palavra não decide sozinha o sentido de uma passagem.",
+            "questions": [
+              "Quais ações e relações são atribuídas ao Espírito neste contexto?"
+            ],
+            "passages": [
+              {
+                "book": "ezekiel",
+                "chapter": 37,
+                "label": "Ezequiel 37"
+              },
+              {
+                "book": "john",
+                "chapter": 14,
+                "label": "João 14"
+              }
+            ]
+          },
+          {
+            "title": "Hamartiologia e justificação",
+            "explanation": "Compare narrativas, poemas e argumentos sobre transgressão e responsabilidade. Não confunda descrição do comportamento, condição humana e uma doutrina posterior sobre a origem do pecado.",
+            "questions": [
+              "Que aspecto do problema humano esta passagem aborda?"
+            ],
+            "passages": [
+              {
+                "book": "genesis",
+                "chapter": 3,
+                "label": "Gênesis 3"
+              },
+              {
+                "book": "psalms",
+                "chapter": 51,
+                "label": "Salmo 51"
+              }
+            ]
+          },
+          {
+            "title": "Sacramentos e santificação",
+            "explanation": "Observe os textos sobre batismo e refeição comunitária distinguindo ação, linguagem e interpretação. O termo sacramento pertence a uma história conceitual que precisa ser explicitada ao comparar tradições.",
+            "questions": [
+              "Quais sentidos são afirmados pela passagem e quais são desenvolvimentos doutrinários?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 6,
+                "label": "Romanos 6"
+              },
+              {
+                "book": "1-corinthians",
+                "chapter": 11,
+                "label": "1 Coríntios 11"
+              }
+            ]
+          },
+          {
+            "title": "Hermenêutica e métodos",
+            "explanation": "Separe observação, interpretação e aplicação. Explicite o que você pressupõe sobre autoria, inspiração, história e linguagem. Pressupostos confessionais e não confessionais devem ser identificados, não escondidos como neutralidade automática.",
+            "questions": [
+              "Que pressuposto meu muda a pergunta que faço ao texto?"
+            ],
+            "passages": [
+              {
+                "book": "luke",
+                "chapter": 10,
+                "label": "Lucas 10"
+              }
+            ]
+          },
+          {
+            "title": "História, geografia e cultura material",
+            "explanation": "Relacione a passagem a lugares, práticas sociais e testemunhos materiais apenas quando houver fontes identificáveis. Um achado arqueológico, sua datação e a interpretação que o conecta ao texto precisam ser registrados separadamente.",
+            "questions": [
+              "O que a fonte material demonstra e qual conexão com o texto permanece hipotética?"
+            ],
+            "passages": [
+              {
+                "book": "acts",
+                "chapter": 17,
+                "label": "Atos 17"
+              }
+            ]
+          },
+          {
+            "title": "Síntese e investigação própria",
+            "explanation": "Escolha uma questão, reúna passagens e fontes com localizadores, formule premissas e conclusão e procure uma objeção séria. Registre sua síntese como provisória e diferencie sua redação de citações das obras consultadas.",
+            "questions": [
+              "O que aprendi, com quais fontes e que lacunas ainda preciso investigar?"
+            ],
+            "passages": []
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:nicene-creed-325",
+            "label": "Credo de Niceia"
+          },
+          {
+            "workId": "work:chalcedonian-definition",
+            "label": "Definição de Calcedônia"
+          },
+          {
+            "workId": "work:aquinas-summa-prima-pars",
+            "label": "Suma Teológica I"
+          },
+          {
+            "workId": "work:aquinas-summa-prima-secundae",
+            "label": "Suma Teológica I–II"
+          },
+          {
+            "workId": "work:didache",
+            "label": "Didaquê"
+          },
+          {
+            "workId": "work:origen-commentary-john-books-1-2",
+            "label": "Orígenes sobre João I–II"
+          },
+          {
+            "workId": "work:first-clement",
+            "label": "1 Clemente"
+          },
+          {
+            "workId": "work:augustine-confessions",
+            "label": "Confissões de Agostinho"
+          },
+          {
+            "workId": "work:aquinas-summa-tertia-pars",
+            "label": "Suma Teológica III"
+          },
+          {
+            "workId": "work:aquinas-summa-secunda-secundae",
+            "label": "Suma Teológica II–II"
+          },
+          {
+            "workId": "work:gospel-thomas-coptic",
+            "label": "Evangelho de Tomé em copta"
+          },
+          {
+            "workId": "work:epistle-diognetus",
+            "label": "Epístola a Diogneto"
+          },
+          {
+            "workId": "work:polycarp-philippians",
+            "label": "Policarpo aos Filipenses"
+          }
+        ],
+        "relatedIds": [
+          "biblia-interpretacao",
+          "teologia-sistematica",
+          "historia-tradicoes",
+          "literatura-fontes"
+        ]
+      },
+      "guide:biblia-interpretacao": {
+        "id": "biblia-interpretacao",
+        "title": "Bíblia e interpretação",
+        "introduction": "Do texto à interpretação: exegese, recepção, hermenêutica e controle das fontes.",
+        "keywords": [
+          "exegese",
+          "hermenêutica"
+        ],
+        "modules": [
+          {
+            "title": "Exegese e história da recepção",
+            "explanation": "Leia a unidade literária antes de isolar um versículo. Registre repetições, conectivos, personagens e mudanças de assunto. Compare traduções e consulte o original sem deduzir o sentido de uma palavra apenas de sua raiz.",
+            "questions": [
+              "Que observações consigo demonstrar no texto, antes de consultar um comentário?"
+            ],
+            "passages": [
+              {
+                "book": "mark",
+                "chapter": 4,
+                "label": "Marcos 4"
+              }
+            ]
+          },
+          {
+            "title": "Hermenêutica e métodos",
+            "explanation": "Separe observação, interpretação e aplicação. Explicite o que você pressupõe sobre autoria, inspiração, história e linguagem. Pressupostos confessionais e não confessionais devem ser identificados, não escondidos como neutralidade automática.",
+            "questions": [
+              "Que pressuposto meu muda a pergunta que faço ao texto?"
+            ],
+            "passages": [
+              {
+                "book": "luke",
+                "chapter": 10,
+                "label": "Lucas 10"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:origen-commentary-john-books-1-2",
+            "label": "Orígenes sobre João I–II"
+          }
+        ],
+        "relatedIds": [
+          "exegese-recepcao",
+          "hermeneutica-metodos"
+        ]
+      },
+      "guide:teologia-sistematica": {
+        "id": "teologia-sistematica",
+        "title": "Teologia sistemática",
+        "introduction": "Doutrinas relacionadas sem confundir tradição, método, posição e evidência textual.",
+        "keywords": [
+          "graça",
+          "trindade",
+          "salvação"
+        ],
+        "modules": [
+          {
+            "title": "Cristianismo histórico e discernimento",
+            "explanation": "Leia credos e confissões como fontes identificadas. Distinga ortodoxia doutrinária e Igreja Ortodoxa; registre os acordos e as divergências entre católicos, ortodoxos e protestantes confessionais.",
+            "questions": [
+              "Qual padrão permite chamar uma tese de incompatível com a fé professada?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 15,
+                "label": "1 Coríntios 15"
+              }
+            ]
+          },
+          {
+            "title": "Trindade e cristologia",
+            "explanation": "Observe títulos, ações e relações atribuídos a Deus, a Jesus e ao Espírito em seus contextos literários. Uma formulação doutrinária posterior e uma observação gramatical são objetos distintos, mesmo quando relacionados.",
+            "questions": [
+              "Quais são os dados textuais e quais são minhas conclusões doutrinárias?"
+            ],
+            "passages": [
+              {
+                "book": "john",
+                "chapter": 1,
+                "label": "João 1"
+              },
+              {
+                "book": "philippians",
+                "chapter": 2,
+                "label": "Filipenses 2"
+              }
+            ]
+          },
+          {
+            "title": "Ética, virtudes e soteriologia",
+            "explanation": "Mapeie como os textos descrevem pecado, reconciliação, libertação, redenção e vida. Essas imagens podem coexistir; não as reduza previamente a um único mecanismo. Separe o vocabulário da passagem da classificação de uma tradição.",
+            "questions": [
+              "De que problema o autor diz que as pessoas precisam ser salvas?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 5,
+                "label": "Romanos 5"
+              },
+              {
+                "book": "ephesians",
+                "chapter": 2,
+                "label": "Efésios 2"
+              }
+            ]
+          },
+          {
+            "title": "Escatologia",
+            "explanation": "Compare os contextos de esperança e ressurreição sem reunir previamente todas as passagens em um único cronograma. Registre o problema pastoral, narrativo ou argumentativo de cada unidade.",
+            "questions": [
+              "O que cada passagem procura responder aos seus destinatários?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 15,
+                "label": "1 Coríntios 15"
+              },
+              {
+                "book": "daniel",
+                "chapter": 12,
+                "label": "Daniel 12"
+              }
+            ]
+          },
+          {
+            "title": "Pneumatologia",
+            "explanation": "Observe cada ocorrência em seu contexto antes de aplicar uma formulação sistemática. Distinga uso lexical, imagem literária e afirmação doutrinária; a variedade de usos de uma palavra não decide sozinha o sentido de uma passagem.",
+            "questions": [
+              "Quais ações e relações são atribuídas ao Espírito neste contexto?"
+            ],
+            "passages": [
+              {
+                "book": "ezekiel",
+                "chapter": 37,
+                "label": "Ezequiel 37"
+              },
+              {
+                "book": "john",
+                "chapter": 14,
+                "label": "João 14"
+              }
+            ]
+          },
+          {
+            "title": "Hamartiologia e justificação",
+            "explanation": "Compare narrativas, poemas e argumentos sobre transgressão e responsabilidade. Não confunda descrição do comportamento, condição humana e uma doutrina posterior sobre a origem do pecado.",
+            "questions": [
+              "Que aspecto do problema humano esta passagem aborda?"
+            ],
+            "passages": [
+              {
+                "book": "genesis",
+                "chapter": 3,
+                "label": "Gênesis 3"
+              },
+              {
+                "book": "psalms",
+                "chapter": 51,
+                "label": "Salmo 51"
+              }
+            ]
+          },
+          {
+            "title": "Sacramentos e santificação",
+            "explanation": "Observe os textos sobre batismo e refeição comunitária distinguindo ação, linguagem e interpretação. O termo sacramento pertence a uma história conceitual que precisa ser explicitada ao comparar tradições.",
+            "questions": [
+              "Quais sentidos são afirmados pela passagem e quais são desenvolvimentos doutrinários?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 6,
+                "label": "Romanos 6"
+              },
+              {
+                "book": "1-corinthians",
+                "chapter": 11,
+                "label": "1 Coríntios 11"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:nicene-creed-325",
+            "label": "Credo de Niceia"
+          },
+          {
+            "workId": "work:chalcedonian-definition",
+            "label": "Definição de Calcedônia"
+          },
+          {
+            "workId": "work:aquinas-summa-prima-pars",
+            "label": "Suma Teológica I"
+          },
+          {
+            "workId": "work:aquinas-summa-prima-secundae",
+            "label": "Suma Teológica I–II"
+          },
+          {
+            "workId": "work:didache",
+            "label": "Didaquê",
+            "locator": "Capítulos 1–6: os dois caminhos"
+          },
+          {
+            "workId": "work:aquinas-summa-tertia-pars",
+            "label": "Suma Teológica III"
+          },
+          {
+            "workId": "work:aquinas-summa-secunda-secundae",
+            "label": "Suma Teológica II–II"
+          }
+        ],
+        "relatedIds": [
+          "cristianismo-historico",
+          "trindade-cristologia",
+          "etica-soteriologia",
+          "escatologia",
+          "pneumatologia",
+          "hamartiologia-justificacao",
+          "sacramentos-santificacao"
+        ]
+      },
+      "guide:historia-tradicoes": {
+        "id": "historia-tradicoes",
+        "title": "História e tradições",
+        "introduction": "Fontes primárias, práticas comunitárias e desenvolvimento histórico das tradições.",
+        "keywords": [
+          "patrística",
+          "eclesiologia"
+        ],
+        "modules": [
+          {
+            "title": "Patrística e cristianismo antigo",
+            "explanation": "Comece por autoria atribuída, datação proposta, gênero e transmissão. Diferencie a época do autor da época do manuscrito e da tradução que você lê. Evite tratar a literatura patrística como uma única voz.",
+            "questions": [
+              "O que sei sobre a origem desta obra e com qual evidência?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Eclesiologia e práticas comunitárias",
+            "explanation": "Compare imagens de corpo, assembleia e povo com textos sobre ministérios e autoridade. Não projete automaticamente estruturas atuais sobre documentos antigos. Anote a escala da afirmação: comunidade local, autor ou tradição.",
+            "questions": [
+              "O texto descreve uma prática local ou estabelece uma norma?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 12,
+                "label": "1 Coríntios 12"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:didache",
+            "label": "Didaquê"
+          },
+          {
+            "workId": "work:first-clement",
+            "label": "1 Clemente"
+          },
+          {
+            "workId": "work:augustine-confessions",
+            "label": "Confissões de Agostinho"
+          },
+          {
+            "workId": "work:epistle-diognetus",
+            "label": "Epístola a Diogneto"
+          },
+          {
+            "workId": "work:polycarp-philippians",
+            "label": "Policarpo aos Filipenses"
+          }
+        ],
+        "relatedIds": [
+          "patristica",
+          "eclesiologia-liturgia"
+        ]
+      },
+      "guide:literatura-fontes": {
+        "id": "literatura-fontes",
+        "title": "Literatura e fontes",
+        "introduction": "Textos antigos, coleções não canônicas e seus contextos documentais.",
+        "keywords": [
+          "Nag Hammadi"
+        ],
+        "modules": [
+          {
+            "title": "Nag Hammadi e cristianismos antigos",
+            "explanation": "Organize a identificação em coleção, códice, tratado e unidade textual. Nag Hammadi não é um único livro. Separe a data do testemunho material das hipóteses sobre composição e não confunda catálogo bibliográfico com texto disponível.",
+            "questions": [
+              "Qual testemunho, edição e idioma estou realmente consultando?"
+            ],
+            "passages": []
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:gospel-thomas-coptic",
+            "label": "Evangelho de Tomé em copta"
+          }
+        ],
+        "relatedIds": [
+          "gnosticismo"
+        ]
+      },
+      "guide:cristianismo-historico": {
+        "id": "cristianismo-historico",
+        "title": "Cristianismo histórico e discernimento",
+        "introduction": "Graça, salvação e vida cristã em fontes patrísticas, católicas, ortodoxas e confessionais. Exame crítico de decisionismo, prosperidade e sincretismos, com critérios e divergências explícitos.",
+        "keywords": [
+          "graça",
+          "justificação",
+          "santificação",
+          "redenção",
+          "predestinação",
+          "regeneração",
+          "livre-arbítrio",
+          "glorificação",
+          "Agostinho",
+          "Suma",
+          "Catecismo",
+          "Westminster",
+          "Augsburgo",
+          "Ware",
+          "sincretismo"
+        ],
+        "modules": [
+          {
+            "title": "Fundamentos e critérios",
+            "explanation": "Leia credos e confissões como fontes identificadas. Distinga ortodoxia doutrinária e Igreja Ortodoxa; registre os acordos e as divergências entre católicos, ortodoxos e protestantes confessionais.",
+            "questions": [
+              "Qual padrão permite chamar uma tese de incompatível com a fé professada?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 15,
+                "label": "1 Coríntios 15"
+              }
+            ]
+          },
+          {
+            "title": "Graça e vida nova",
+            "explanation": "Estude graça, justificação, santificação, redenção e regeneração nas aulas desenvolvidas. Compare os localizadores da Suma, do Catecismo e de Augsburgo com as passagens completas.",
+            "questions": [
+              "Como a iniciativa divina se relaciona com fé, obras e transformação em cada fonte?"
+            ],
+            "passages": [
+              {
+                "book": "ephesians",
+                "chapter": 2,
+                "label": "Efésios 2"
+              },
+              {
+                "book": "romans",
+                "chapter": 6,
+                "label": "Romanos 6"
+              },
+              {
+                "book": "titus",
+                "chapter": 3,
+                "label": "Tito 3"
+              }
+            ]
+          },
+          {
+            "title": "Eleição, vontade e esperança",
+            "explanation": "Leia predestinação, livre-arbítrio e glorificação sem reduzir eleição a fatalismo, vontade a autonomia absoluta ou salvação a êxito material. A divergência deve ser reconstruída antes de ser criticada.",
+            "questions": [
+              "Que premissa diferencia as explicações das tradições, e qual objeção cada uma enfrenta?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 8,
+                "label": "Romanos 8"
+              },
+              {
+                "book": "philippians",
+                "chapter": 2,
+                "label": "Filipenses 2"
+              }
+            ]
+          },
+          {
+            "title": "Discernimento e crítica",
+            "explanation": "Examine decisionismo, barganha religiosa, manipulação espiritual e calendários especulativos. Para sincretismos, separe incompatibilidade doutrinária e genealogia histórica; semelhança entre práticas não comprova influência.",
+            "questions": [
+              "Qual prática está em exame, quem a descreve, qual critério é usado e o que a evidência permite concluir?"
+            ],
+            "passages": [
+              {
+                "book": "acts",
+                "chapter": 8,
+                "label": "Atos 8"
+              },
+              {
+                "book": "1-timothy",
+                "chapter": 6,
+                "label": "1 Timóteo 6"
+              },
+              {
+                "book": "mark",
+                "chapter": 13,
+                "label": "Marcos 13"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:nicene-creed-325",
+            "label": "Credo de Niceia",
+            "locator": "Confissão sobre o Filho; comparar recepção posterior"
+          },
+          {
+            "workId": "work:chalcedonian-definition",
+            "label": "Definição de Calcedônia",
+            "locator": "Unidade pessoal e duas naturezas de Cristo"
+          },
+          {
+            "workId": "work:aquinas-summa-prima-pars",
+            "label": "Suma Teológica I",
+            "locator": "Questão 23: predestinação"
+          },
+          {
+            "workId": "work:aquinas-summa-prima-secundae",
+            "label": "Suma Teológica I–II",
+            "locator": "Questões 109–114: graça, justificação e mérito"
+          },
+          {
+            "workId": "work:didache",
+            "label": "Didaquê",
+            "locator": "Capítulos 1–6: os dois caminhos"
+          }
+        ],
+        "relatedIds": [
+          "trindade-cristologia",
+          "etica-soteriologia",
+          "escatologia",
+          "pneumatologia",
+          "hamartiologia-justificacao",
+          "sacramentos-santificacao"
+        ]
+      },
+      "guide:exegese-recepcao": {
+        "id": "exegese-recepcao",
+        "title": "Exegese e história da recepção",
+        "introduction": "Compare o texto bíblico com uma leitura patrística extensa, sem confundir recepção antiga com sentido lexical automático.",
+        "keywords": [
+          "exegese",
+          "contexto",
+          "exegesis"
+        ],
+        "modules": [
+          {
+            "title": "Delimitar a passagem e observar o texto",
+            "explanation": "Leia a unidade literária antes de isolar um versículo. Registre repetições, conectivos, personagens e mudanças de assunto. Compare traduções e consulte o original sem deduzir o sentido de uma palavra apenas de sua raiz.",
+            "questions": [
+              "Que observações consigo demonstrar no texto, antes de consultar um comentário?"
+            ],
+            "passages": [
+              {
+                "book": "mark",
+                "chapter": 4,
+                "label": "Marcos 4"
+              }
+            ]
+          },
+          {
+            "title": "Reconstruir contexto e argumento",
+            "explanation": "Distinga o que a passagem informa daquilo que uma reconstrução histórica propõe. Identifique gênero, destinatários e função do trecho no livro. Para cada hipótese de contexto, anote a fonte, a data e os limites da evidência.",
+            "questions": [
+              "Como o parágrafo anterior e o seguinte limitam a minha interpretação?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 3,
+                "label": "Romanos 3"
+              }
+            ]
+          },
+          {
+            "title": "Comparar a história da recepção",
+            "explanation": "Leia um intérprete antigo e um comentário moderno. Separe a leitura do autor, sua tradição e o método empregado. Uma interpretação antiga é evidência de recepção, mas não determina sozinha o sentido original.",
+            "questions": [
+              "Quais diferenças vêm do texto e quais vêm dos pressupostos dos intérpretes?"
+            ],
+            "passages": [
+              {
+                "book": "john",
+                "chapter": 1,
+                "label": "João 1"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:origen-commentary-john-books-1-2",
+            "label": "Orígenes sobre João I–II"
+          }
+        ],
+        "relatedIds": [
+          "hermeneutica-metodos"
+        ]
+      },
+      "guide:patristica": {
+        "id": "patristica",
+        "title": "Patrística e cristianismo antigo",
+        "introduction": "Fontes primárias para comunidade, ética, martírio, formação doutrinária e autobiografia espiritual.",
+        "keywords": [
+          "patrística",
+          "Agostinho",
+          "Clemente"
+        ],
+        "modules": [
+          {
+            "title": "Ler fontes antigas como documentos",
+            "explanation": "Comece por autoria atribuída, datação proposta, gênero e transmissão. Diferencie a época do autor da época do manuscrito e da tradução que você lê. Evite tratar a literatura patrística como uma única voz.",
+            "questions": [
+              "O que sei sobre a origem desta obra e com qual evidência?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Comunidade, ensino e conflito",
+            "explanation": "Compare Didaquê e 1 Clemente quanto a instrução, autoridade e convivência. Registre o que cada documento afirma, o que pressupõe e o que permanece desconhecido sobre sua comunidade.",
+            "questions": [
+              "Quais práticas aparecem em cada documento e onde há diferenças?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 12,
+                "label": "1 Coríntios 12"
+              }
+            ]
+          },
+          {
+            "title": "Memória, experiência e recepção",
+            "explanation": "Leia as Confissões de Agostinho distinguindo narrativa autobiográfica, oração e reflexão. Compare um tema com outra fonte antiga e registre a transformação das perguntas ao longo do tempo.",
+            "questions": [
+              "Como o gênero da obra influencia a maneira de apresentar sua experiência?"
+            ],
+            "passages": [
+              {
+                "book": "psalms",
+                "chapter": 51,
+                "label": "Salmo 51"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:didache",
+            "label": "Didaquê"
+          },
+          {
+            "workId": "work:first-clement",
+            "label": "1 Clemente"
+          },
+          {
+            "workId": "work:augustine-confessions",
+            "label": "Confissões de Agostinho"
+          }
+        ],
+        "relatedIds": [
+          "eclesiologia-liturgia"
+        ]
+      },
+      "guide:trindade-cristologia": {
+        "id": "trindade-cristologia",
+        "title": "Trindade e cristologia",
+        "introduction": "Coloque documentos conciliares em diálogo com a organização escolástica das questões teológicas.",
+        "keywords": [
+          "trindade",
+          "cristologia",
+          "encarnação"
+        ],
+        "modules": [
+          {
+            "title": "Linguagem bíblica sobre Deus e Cristo",
+            "explanation": "Observe títulos, ações e relações atribuídos a Deus, a Jesus e ao Espírito em seus contextos literários. Uma formulação doutrinária posterior e uma observação gramatical são objetos distintos, mesmo quando relacionados.",
+            "questions": [
+              "Quais são os dados textuais e quais são minhas conclusões doutrinárias?"
+            ],
+            "passages": [
+              {
+                "book": "john",
+                "chapter": 1,
+                "label": "João 1"
+              },
+              {
+                "book": "philippians",
+                "chapter": 2,
+                "label": "Filipenses 2"
+              }
+            ]
+          },
+          {
+            "title": "Credos e controvérsias",
+            "explanation": "Compare os documentos de Niceia e Calcedônia disponíveis no acervo. Identifique o problema que cada formulação procura responder, o vocabulário empregado e aquilo que o documento não resolve. Registre diferenças históricas sem caricaturar as posições.",
+            "questions": [
+              "Que problema cada expressão do credo pretende delimitar?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Construir um argumento comparativo",
+            "explanation": "Organize uma conclusão sobre pessoa e obra de Cristo com premissas, evidências e objeções. Consulte a Suma como uma organização específica de questões, não como representante automática de todas as tradições.",
+            "questions": [
+              "Qual objeção mais forte exigiria que eu revisasse o argumento?"
+            ],
+            "passages": [
+              {
+                "book": "colossians",
+                "chapter": 1,
+                "label": "Colossenses 1"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:nicene-creed-325",
+            "label": "Credo de Niceia"
+          },
+          {
+            "workId": "work:chalcedonian-definition",
+            "label": "Definição de Calcedônia"
+          },
+          {
+            "workId": "work:aquinas-summa-prima-pars",
+            "label": "Suma Teológica I"
+          },
+          {
+            "workId": "work:aquinas-summa-tertia-pars",
+            "label": "Suma Teológica III"
+          }
+        ],
+        "relatedIds": [
+          "cristianismo-historico",
+          "etica-soteriologia",
+          "escatologia",
+          "pneumatologia",
+          "hamartiologia-justificacao",
+          "sacramentos-santificacao"
+        ]
+      },
+      "guide:etica-soteriologia": {
+        "id": "etica-soteriologia",
+        "title": "Ética, virtudes e soteriologia",
+        "introduction": "Investigue atos humanos, hábitos, lei, graça, virtudes e vícios nas duas seções da Segunda Parte da Suma.",
+        "keywords": [
+          "salvação",
+          "expiação",
+          "soteriologia"
+        ],
+        "modules": [
+          {
+            "title": "O problema da salvação",
+            "explanation": "Mapeie como os textos descrevem pecado, reconciliação, libertação, redenção e vida. Essas imagens podem coexistir; não as reduza previamente a um único mecanismo. Separe o vocabulário da passagem da classificação de uma tradição.",
+            "questions": [
+              "De que problema o autor diz que as pessoas precisam ser salvas?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 5,
+                "label": "Romanos 5"
+              },
+              {
+                "book": "ephesians",
+                "chapter": 2,
+                "label": "Efésios 2"
+              }
+            ]
+          },
+          {
+            "title": "Modelos de expiação e graça",
+            "explanation": "Compare as perguntas de modelos como Christus Victor, satisfação, substituição penal e influência moral. Para atribuir um modelo a um autor ou tradição, procure uma fonte específica e seu período. Registre convergências e divergências sem declarar um vencedor automático.",
+            "questions": [
+              "Que premissas diferenciam os modelos e que textos cada argumento mobiliza?"
+            ],
+            "passages": [
+              {
+                "book": "hebrews",
+                "chapter": 9,
+                "label": "Hebreus 9"
+              }
+            ]
+          },
+          {
+            "title": "Virtudes, ação humana e vida ética",
+            "explanation": "Relacione graça, liberdade, hábitos, virtudes e ação comunitária. Ao consultar a Segunda Parte da Suma, distinga a pergunta, as objeções, a resposta e as réplicas. Produza uma síntese própria com referências de página ou seção.",
+            "questions": [
+              "Como o argumento conecta salvação e transformação da vida sem confundi-las?"
+            ],
+            "passages": [
+              {
+                "book": "galatians",
+                "chapter": 5,
+                "label": "Gálatas 5"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:aquinas-summa-prima-secundae",
+            "label": "Suma Teológica I–II"
+          },
+          {
+            "workId": "work:aquinas-summa-secunda-secundae",
+            "label": "Suma Teológica II–II"
+          }
+        ],
+        "relatedIds": [
+          "cristianismo-historico",
+          "trindade-cristologia",
+          "escatologia",
+          "pneumatologia",
+          "hamartiologia-justificacao",
+          "sacramentos-santificacao"
+        ]
+      },
+      "guide:gnosticismo": {
+        "id": "gnosticismo",
+        "title": "Nag Hammadi e cristianismos antigos",
+        "introduction": "Comece pelo testemunho copta de Tomé e use o catálogo dos 13 códices para controlar o que ainda não possui texto licenciado.",
+        "keywords": [
+          "Nag Hammadi",
+          "gnosticismo",
+          "Tomé"
+        ],
+        "modules": [
+          {
+            "title": "Coleção, códice e tratado",
+            "explanation": "Organize a identificação em coleção, códice, tratado e unidade textual. Nag Hammadi não é um único livro. Separe a data do testemunho material das hipóteses sobre composição e não confunda catálogo bibliográfico com texto disponível.",
+            "questions": [
+              "Qual testemunho, edição e idioma estou realmente consultando?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Ler Tomé com controle de tradução",
+            "explanation": "O testemunho copta disponível pode servir à consulta documental. Uma tradução portuguesa ausente não deve ser substituída por uma tradução imaginada. Ao comparar ditos com evangelhos, registre a edição e o local exato de cada paralelo.",
+            "questions": [
+              "O paralelo envolve palavras, tema ou estrutura? O que ele não demonstra?"
+            ],
+            "passages": [
+              {
+                "book": "matthew",
+                "chapter": 13,
+                "label": "Mateus 13"
+              }
+            ]
+          },
+          {
+            "title": "Categorias e hipóteses históricas",
+            "explanation": "Investigue o uso do rótulo gnosticismo e as diferenças entre obras assim classificadas. Formule hipóteses sobre relações literárias como hipóteses concorrentes, não como fatos deduzidos da semelhança de um dito.",
+            "questions": [
+              "Que alternativa histórica também explicaria essa semelhança?"
+            ],
+            "passages": []
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:gospel-thomas-coptic",
+            "label": "Evangelho de Tomé em copta"
+          }
+        ],
+        "relatedIds": []
+      },
+      "guide:eclesiologia-liturgia": {
+        "id": "eclesiologia-liturgia",
+        "title": "Eclesiologia e práticas comunitárias",
+        "introduction": "Batismo, eucaristia, ministério, disciplina e identidade eclesial em documentos dos primeiros séculos.",
+        "keywords": [
+          "eclesiologia",
+          "liturgia",
+          "igreja"
+        ],
+        "modules": [
+          {
+            "title": "Imagens e organização comunitária",
+            "explanation": "Compare imagens de corpo, assembleia e povo com textos sobre ministérios e autoridade. Não projete automaticamente estruturas atuais sobre documentos antigos. Anote a escala da afirmação: comunidade local, autor ou tradição.",
+            "questions": [
+              "O texto descreve uma prática local ou estabelece uma norma?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 12,
+                "label": "1 Coríntios 12"
+              }
+            ]
+          },
+          {
+            "title": "Práticas litúrgicas e fontes",
+            "explanation": "Leia as instruções da Didaquê sobre práticas comunitárias em sua própria sequência. Compare oração, batismo e refeição ritual com os textos bíblicos, indicando diferenças de gênero e de contexto.",
+            "questions": [
+              "Que evidência seria necessária para generalizar uma prática a outras comunidades?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 11,
+                "label": "1 Coríntios 11"
+              }
+            ]
+          },
+          {
+            "title": "Identidade, disciplina e sociedade",
+            "explanation": "Use Diogneto e Policarpo para investigar identidade e relações sociais. Construa uma comparação citável, distinguindo descrição histórica, ideal normativo e interpretação contemporânea.",
+            "questions": [
+              "Onde a fonte descreve uma realidade e onde procura moldar o comportamento?"
+            ],
+            "passages": [
+              {
+                "book": "1-peter",
+                "chapter": 2,
+                "label": "1 Pedro 2"
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "workId": "work:didache",
+            "label": "Didaquê"
+          },
+          {
+            "workId": "work:epistle-diognetus",
+            "label": "Epístola a Diogneto"
+          },
+          {
+            "workId": "work:polycarp-philippians",
+            "label": "Policarpo aos Filipenses"
+          }
+        ],
+        "relatedIds": [
+          "patristica"
+        ]
+      },
+      "guide:escatologia": {
+        "id": "escatologia",
+        "title": "Escatologia",
+        "introduction": "Morte, ressurreição, juízo, esperança e leituras apocalípticas. A trilha está pronta, mas ainda carece de uma coleção especializada instalada.",
+        "keywords": [
+          "escatologia",
+          "ressurreição",
+          "apocalíptica"
+        ],
+        "modules": [
+          {
+            "title": "Esperança, morte e ressurreição",
+            "explanation": "Compare os contextos de esperança e ressurreição sem reunir previamente todas as passagens em um único cronograma. Registre o problema pastoral, narrativo ou argumentativo de cada unidade.",
+            "questions": [
+              "O que cada passagem procura responder aos seus destinatários?"
+            ],
+            "passages": [
+              {
+                "book": "1-corinthians",
+                "chapter": 15,
+                "label": "1 Coríntios 15"
+              },
+              {
+                "book": "daniel",
+                "chapter": 12,
+                "label": "Daniel 12"
+              }
+            ]
+          },
+          {
+            "title": "Profecia e linguagem apocalíptica",
+            "explanation": "Observe símbolos, alusões, visões e repetições. Antes de associar uma imagem a um evento, investigue seu uso no próprio livro e nas fontes anteriores. Diferencie relação textual verificável e reconstrução histórica.",
+            "questions": [
+              "Que elementos do gênero impedem uma leitura apenas literalista?"
+            ],
+            "passages": [
+              {
+                "book": "revelation",
+                "chapter": 21,
+                "label": "Apocalipse 21"
+              }
+            ]
+          },
+          {
+            "title": "Sistemas interpretativos em comparação",
+            "explanation": "Compare leituras preteristas, historicistas, futuristas e idealistas por suas premissas e tratamento das passagens. Um sistema interpretativo não equivale à identidade confessional de todo leitor.",
+            "questions": [
+              "Que passagem desafia cada sistema e como ele responde?"
+            ],
+            "passages": [
+              {
+                "book": "matthew",
+                "chapter": 24,
+                "label": "Mateus 24"
+              }
+            ]
+          }
+        ],
+        "resources": [],
+        "relatedIds": [
+          "cristianismo-historico",
+          "trindade-cristologia",
+          "etica-soteriologia",
+          "pneumatologia",
+          "hamartiologia-justificacao",
+          "sacramentos-santificacao"
+        ]
+      },
+      "guide:pneumatologia": {
+        "id": "pneumatologia",
+        "title": "Pneumatologia",
+        "introduction": "Pessoa e obra do Espírito, dons, santificação e experiência comunitária, com separação entre texto, doutrina e tradição.",
+        "keywords": [
+          "Espírito Santo",
+          "pneumatologia",
+          "dons"
+        ],
+        "modules": [
+          {
+            "title": "Vocabulário e contextos do Espírito",
+            "explanation": "Observe cada ocorrência em seu contexto antes de aplicar uma formulação sistemática. Distinga uso lexical, imagem literária e afirmação doutrinária; a variedade de usos de uma palavra não decide sozinha o sentido de uma passagem.",
+            "questions": [
+              "Quais ações e relações são atribuídas ao Espírito neste contexto?"
+            ],
+            "passages": [
+              {
+                "book": "ezekiel",
+                "chapter": 37,
+                "label": "Ezequiel 37"
+              },
+              {
+                "book": "john",
+                "chapter": 14,
+                "label": "João 14"
+              }
+            ]
+          },
+          {
+            "title": "Comunidade, dons e discernimento",
+            "explanation": "Leia a sequência do argumento sobre dons, corpo e amor. Compare narrativas de experiência com instruções comunitárias sem pressupor que um gênero estabelece todas as regras do outro.",
+            "questions": [
+              "Como o autor relaciona dons e responsabilidade comunitária?"
+            ],
+            "passages": [
+              {
+                "book": "acts",
+                "chapter": 2,
+                "label": "Atos 2"
+              },
+              {
+                "book": "1-corinthians",
+                "chapter": 12,
+                "label": "1 Coríntios 12"
+              }
+            ]
+          },
+          {
+            "title": "Santificação e posições confessionais",
+            "explanation": "Separe as perguntas sobre experiência, ética e formulação doutrinária. Compare posições apenas com documentos identificáveis e registre onde a evidência não basta para atribuir uma posição a uma tradição inteira.",
+            "questions": [
+              "Que afirmação depende da fonte confessional e qual depende da leitura do texto?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 8,
+                "label": "Romanos 8"
+              }
+            ]
+          }
+        ],
+        "resources": [],
+        "relatedIds": [
+          "cristianismo-historico",
+          "trindade-cristologia",
+          "etica-soteriologia",
+          "escatologia",
+          "hamartiologia-justificacao",
+          "sacramentos-santificacao"
+        ]
+      },
+      "guide:hamartiologia-justificacao": {
+        "id": "hamartiologia-justificacao",
+        "title": "Hamartiologia e justificação",
+        "introduction": "Pecado, culpa, graça e justificação organizados como problemas distintos e comparáveis entre tradições.",
+        "keywords": [
+          "pecado",
+          "justificação",
+          "graça"
+        ],
+        "modules": [
+          {
+            "title": "Pecado, responsabilidade e condição humana",
+            "explanation": "Compare narrativas, poemas e argumentos sobre transgressão e responsabilidade. Não confunda descrição do comportamento, condição humana e uma doutrina posterior sobre a origem do pecado.",
+            "questions": [
+              "Que aspecto do problema humano esta passagem aborda?"
+            ],
+            "passages": [
+              {
+                "book": "genesis",
+                "chapter": 3,
+                "label": "Gênesis 3"
+              },
+              {
+                "book": "psalms",
+                "chapter": 51,
+                "label": "Salmo 51"
+              }
+            ]
+          },
+          {
+            "title": "Justificação em seu argumento",
+            "explanation": "Leia Romanos e Gálatas em unidades argumentativas. Identifique quem fala, a quem responde e como usa lei, fé e obras. Compare Tiago sem presumir antecipadamente identidade ou incompatibilidade de vocabulário.",
+            "questions": [
+              "Fé e obras respondem à mesma pergunta nos textos comparados?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 3,
+                "label": "Romanos 3"
+              },
+              {
+                "book": "james",
+                "chapter": 2,
+                "label": "Tiago 2"
+              }
+            ]
+          },
+          {
+            "title": "Comparar formulações com fontes",
+            "explanation": "Organize as diferenças sobre culpa, graça e justificação em proposições específicas. Para cada atribuição histórica, guarde o documento e seu período. Não reduza uma tradição a uma frase fora do contexto.",
+            "questions": [
+              "Que evidência permitiria corrigir minha descrição da posição alheia?"
+            ],
+            "passages": [
+              {
+                "book": "galatians",
+                "chapter": 2,
+                "label": "Gálatas 2"
+              }
+            ]
+          }
+        ],
+        "resources": [],
+        "relatedIds": [
+          "cristianismo-historico",
+          "trindade-cristologia",
+          "etica-soteriologia",
+          "escatologia",
+          "pneumatologia",
+          "sacramentos-santificacao"
+        ]
+      },
+      "guide:sacramentos-santificacao": {
+        "id": "sacramentos-santificacao",
+        "title": "Sacramentos e santificação",
+        "introduction": "Práticas, doutrinas e desenvolvimento histórico sem reduzir posições confessionais a uma única resposta.",
+        "keywords": [
+          "sacramento",
+          "batismo",
+          "santificação"
+        ],
+        "modules": [
+          {
+            "title": "Rito, sinal e interpretação",
+            "explanation": "Observe os textos sobre batismo e refeição comunitária distinguindo ação, linguagem e interpretação. O termo sacramento pertence a uma história conceitual que precisa ser explicitada ao comparar tradições.",
+            "questions": [
+              "Quais sentidos são afirmados pela passagem e quais são desenvolvimentos doutrinários?"
+            ],
+            "passages": [
+              {
+                "book": "romans",
+                "chapter": 6,
+                "label": "Romanos 6"
+              },
+              {
+                "book": "1-corinthians",
+                "chapter": 11,
+                "label": "1 Coríntios 11"
+              }
+            ]
+          },
+          {
+            "title": "Documentar práticas e divergências",
+            "explanation": "Compare a Didaquê com uma fonte confessional do acervo. Registre participantes, elementos, finalidade e contexto de cada prática. Uma diferença de prática não implica automaticamente uma diferença em todas as doutrinas.",
+            "questions": [
+              "O que muda entre as fontes e que explicação cada uma oferece?"
+            ],
+            "passages": []
+          },
+          {
+            "title": "Vida ética e transformação",
+            "explanation": "Estude santificação em conexão com comunidade, hábitos e responsabilidade. Distinga a descrição de um processo, um imperativo moral e uma teoria sobre como ocorre a transformação.",
+            "questions": [
+              "Como a passagem articula iniciativa divina e ação humana?"
+            ],
+            "passages": [
+              {
+                "book": "1-thessalonians",
+                "chapter": 4,
+                "label": "1 Tessalonicenses 4"
+              },
+              {
+                "book": "galatians",
+                "chapter": 5,
+                "label": "Gálatas 5"
+              }
+            ]
+          }
+        ],
+        "resources": [],
+        "relatedIds": [
+          "cristianismo-historico",
+          "trindade-cristologia",
+          "etica-soteriologia",
+          "escatologia",
+          "pneumatologia",
+          "hamartiologia-justificacao"
+        ]
+      },
+      "guide:hermeneutica-metodos": {
+        "id": "hermeneutica-metodos",
+        "title": "Hermenêutica e métodos",
+        "introduction": "Aprenda a distinguir observação textual, exegese, aplicação, método histórico e pressupostos interpretativos.",
+        "keywords": [
+          "hermenêutica",
+          "interpretação",
+          "hermeneutics"
+        ],
+        "modules": [
+          {
+            "title": "Texto, leitor e pressupostos",
+            "explanation": "Separe observação, interpretação e aplicação. Explicite o que você pressupõe sobre autoria, inspiração, história e linguagem. Pressupostos confessionais e não confessionais devem ser identificados, não escondidos como neutralidade automática.",
+            "questions": [
+              "Que pressuposto meu muda a pergunta que faço ao texto?"
+            ],
+            "passages": [
+              {
+                "book": "luke",
+                "chapter": 10,
+                "label": "Lucas 10"
+              }
+            ]
+          },
+          {
+            "title": "Experimentar métodos distintos",
+            "explanation": "Compare uma análise histórico-gramatical, uma histórico-crítica e uma narrativa da mesma unidade. Cada método delimita perguntas e evidências diferentes. Não trate método, tradição e postura epistemológica como categorias equivalentes.",
+            "questions": [
+              "O que cada método permite concluir e o que deixa em aberto?"
+            ],
+            "passages": [
+              {
+                "book": "genesis",
+                "chapter": 1,
+                "label": "Gênesis 1"
+              }
+            ]
+          },
+          {
+            "title": "Aplicação responsável e revisão",
+            "explanation": "Escreva uma interpretação com suas razões e uma alternativa plausível. Só depois proponha aplicação, indicando a distância cultural entre o texto e o presente. Revise sua leitura quando uma evidência contrariar a hipótese inicial.",
+            "questions": [
+              "Minha aplicação depende de uma conclusão que o texto não sustenta?"
+            ],
+            "passages": [
+              {
+                "book": "james",
+                "chapter": 2,
+                "label": "Tiago 2"
+              }
+            ]
+          }
+        ],
+        "resources": [],
+        "relatedIds": [
+          "exegese-recepcao"
+        ]
+      }
+    },
     "lessons": {
       "entity:work:gospel-of-john": {
         "title": "Evangelho segundo João",
@@ -8230,6 +9936,24 @@
           "context",
           "parable",
           "reception"
+        ]
+      },
+      "study-guide:cristianismo-historico": {
+        "title": "Cristianismo histórico e discernimento",
+        "chapterIds": [
+          "historic:criteria",
+          "historic:grace",
+          "historic:justification",
+          "historic:sanctification",
+          "historic:redemption",
+          "historic:predestination",
+          "historic:regeneration",
+          "historic:freedom",
+          "historic:glorification",
+          "historic:finney",
+          "historic:syncretism",
+          "historic:prosperity",
+          "historic:eschatology"
         ]
       },
       "study-guide:exegese-recepcao": {
@@ -10351,8 +12075,8 @@
           "A ação do Espírito é interpretada em relação à vida da comunidade e ao testemunho de Cristo. O debate sobre carismas envolve continuidade, diversidade e critérios de discernimento. Tradições pentecostais dão destaque particular a certas experiências, mas não esgotam toda a pneumatologia cristã."
         ],
         "references": [
-          "oca",
-          "pentecostal"
+          "oca-spirit",
+          "councils"
         ],
         "foundation": [
           {
@@ -10362,18 +12086,18 @@
             "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
             "sources": [
               {
-                "title": "The Orthodox Faith — doutrina e Escritura",
-                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith",
+                "title": "The Orthodox Faith — Holy Spirit",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/holy-spirit",
                 "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição ortodoxa bizantina — Orthodox Church in America",
+                "perspective": "Exposição confessional da Orthodox Church in America",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Statement of Fundamental Truths",
-                "url": "https://ag.org/Beliefs/Statement-of-Fundamental-truths",
+                "title": "The Seven Ecumenical Councils — documentos históricos",
+                "url": "https://www.ccel.org/ccel/schaff/npnf214.html",
                 "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Fonte das Assembleias de Deus dos EUA; não representa todo o pentecostalismo",
+                "perspective": "Coleção documental em tradução histórica",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               }
@@ -10410,7 +12134,7 @@
         ],
         "references": [
           "oca-spirit",
-          "pentecostal"
+          "councils"
         ],
         "foundation": [
           {
@@ -10428,10 +12152,10 @@
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Statement of Fundamental Truths",
-                "url": "https://ag.org/Beliefs/Statement-of-Fundamental-truths",
+                "title": "The Seven Ecumenical Councils — documentos históricos",
+                "url": "https://www.ccel.org/ccel/schaff/npnf214.html",
                 "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Fonte das Assembleias de Deus dos EUA; não representa todo o pentecostalismo",
+                "perspective": "Coleção documental em tradução histórica",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               }
@@ -10455,7 +12179,7 @@
         ],
         "references": [
           "oca",
-          "pentecostal",
+          "augsburg",
           "councils"
         ],
         "foundation": [
@@ -10474,10 +12198,10 @@
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Statement of Fundamental Truths",
-                "url": "https://ag.org/Beliefs/Statement-of-Fundamental-truths",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Fonte das Assembleias de Deus dos EUA; não representa todo o pentecostalismo",
+                "title": "Confissão de Augsburgo — texto e artigos",
+                "url": "https://bookofconcord.org/augsburg-confession/",
+                "locator": "Artigos pertinentes ao tema; IV e VI para justificação e obediência",
+                "perspective": "Fonte primária luterana",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
@@ -10739,8 +12463,8 @@
         ],
         "references": [
           "augsburg",
-          "mennonite",
-          "wesley"
+          "oca-redemption",
+          "aquinas-grace-need"
         ],
         "foundation": [
           {
@@ -10758,18 +12482,18 @@
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Confession of Faith in a Mennonite Perspective",
-                "url": "https://www.mennoniteusa.org/who-are-mennonites/what-we-believe/confession-of-faith/",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Fonte primária menonita/anabatista",
+                "title": "The Orthodox Faith — Redenção",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/redemption",
+                "locator": "The Orthodox Faith, volume I, Symbol of Faith: Redemption",
+                "perspective": "Exposição ortodoxa bizantina da OCA em inglês; entrega de Cristo e salvação",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "The Wesleyan Concept of Grace",
-                "url": "https://www.umc.org/content/the-wesleyan-concept-of-grace",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição metodista — graça e santificação",
+                "title": "Tomás de Aquino — Suma I–II, questão 109: necessidade da graça",
+                "url": "https://www.newadvent.org/summa/2109.htm",
+                "locator": "Suma Teológica I–II, q.109, artigos 1–10",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.109, artigos 1–10",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               }
@@ -10854,12 +12578,12 @@
         "title": "Graça, fé, justificação e transformação",
         "paragraphs": [
           "Graça designa a iniciativa e o dom de Deus, não apenas uma recompensa por realizações humanas. As tradições cristãs discutem como essa iniciativa se relaciona com fé, liberdade, obras e vida comunitária. A divergência não pode ser resumida corretamente pela oposição entre pessoas que valorizam graça e pessoas que não a valorizam.",
-          "Na linguagem luterana da Confissão de Augsburgo, a justificação é apresentada como acolhimento por causa de Cristo mediante a fé, e não como conquista por mérito próprio. A tradição reformada também enfatiza a iniciativa divina e desenvolve discussões próprias sobre eleição e perseverança. Na apresentação wesleyana, graça preveniente, justificadora e santificadora descrevem dimensões da ação de Deus que antecede, acolhe e transforma a pessoa.",
+          "Augsburgo IV apresenta acolhimento por causa de Cristo mediante a fé; a tradição reformada desenvolve eleição e perseverança. Tomás, na Suma I–II, questões 109–113, examina necessidade, natureza e efeitos da graça. Essas fontes sustentam uma comparação histórica que distingue justificação e transformação sem reduzir a salvação a decisão pública ou desempenho religioso.",
           "Justificação e santificação são relacionadas de maneiras diferentes. A primeira pode enfatizar perdão, aceitação ou justiça; a segunda trata da transformação da vida. Confundir os termos impede perceber a questão real: como uma nova relação com Deus se relaciona com mudança de hábitos, amor ao próximo e ação ética. A distinção organiza o debate sem afirmar que essas dimensões sejam separáveis na experiência."
         ],
         "references": [
           "augsburg",
-          "wesley",
+          "aquinas-grace-need",
           "dort"
         ],
         "foundation": [
@@ -10878,10 +12602,10 @@
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "The Wesleyan Concept of Grace",
-                "url": "https://www.umc.org/content/the-wesleyan-concept-of-grace",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição metodista — graça e santificação",
+                "title": "Tomás de Aquino — Suma I–II, questão 109: necessidade da graça",
+                "url": "https://www.newadvent.org/summa/2109.htm",
+                "locator": "Suma Teológica I–II, q.109, artigos 1–10",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.109, artigos 1–10",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
@@ -11149,8 +12873,8 @@
           "As interpretações de textos apocalípticos precisam considerar símbolos e gêneros. Um número ou uma visão não funciona necessariamente como previsão técnica que possa ser transferida diretamente para um calendário contemporâneo. Há diferenças entre explicar a imagem no contexto do texto e aplicá-la a uma situação posterior."
         ],
         "references": [
-          "oca",
-          "pentecostal"
+          "oca-eternal-life",
+          "westminster"
         ],
         "foundation": [
           {
@@ -11160,18 +12884,18 @@
             "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
             "sources": [
               {
-                "title": "The Orthodox Faith — doutrina e Escritura",
-                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição ortodoxa bizantina — Orthodox Church in America",
+                "title": "The Orthodox Faith — Vida eterna",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/eternal-life",
+                "locator": "The Orthodox Faith, volume I, Symbol of Faith: Eternal Life",
+                "perspective": "Exposição ortodoxa bizantina da OCA em inglês; comunhão e esperança",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Statement of Fundamental Truths",
-                "url": "https://ag.org/Beliefs/Statement-of-Fundamental-truths",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Fonte das Assembleias de Deus dos EUA; não representa todo o pentecostalismo",
+                "title": "Confissão de Westminster",
+                "url": "https://opc.org/wcf.html",
+                "locator": "Recensão da OPC; identificar o capítulo consultado",
+                "perspective": "Fonte primária reformada, recensão da OPC",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               }
@@ -11252,8 +12976,8 @@
           "Ressurreição não é simplesmente outro nome para sobrevivência da alma. A esperança cristã clássica envolve a pessoa e a superação da morte. Juízo final, por sua vez, articula responsabilidade e justiça. As tradições discutem a natureza dessa realização e a relação entre imagens bíblicas e formulações conceituais."
         ],
         "references": [
-          "oca",
-          "pentecostal",
+          "oca-judgment",
+          "westminster",
           "anglican"
         ],
         "foundation": [
@@ -11264,18 +12988,18 @@
             "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
             "sources": [
               {
-                "title": "The Orthodox Faith — doutrina e Escritura",
-                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith",
+                "title": "The Orthodox Faith — Judgment",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/judgment",
                 "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição ortodoxa bizantina — Orthodox Church in America",
+                "perspective": "Exposição ortodoxa sobre ressurreição, esperança e juízo",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Statement of Fundamental Truths",
-                "url": "https://ag.org/Beliefs/Statement-of-Fundamental-truths",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Fonte das Assembleias de Deus dos EUA; não representa todo o pentecostalismo",
+                "title": "Confissão de Westminster",
+                "url": "https://opc.org/wcf.html",
+                "locator": "Recensão da OPC; identificar o capítulo consultado",
+                "perspective": "Fonte primária reformada, recensão da OPC",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
@@ -11377,11 +13101,11 @@
         "title": "Justificação",
         "paragraphs": [
           "Justificação é a linguagem da relação entre justiça, pecado e acolhimento por Deus. Em Paulo, ela aparece em argumentos sobre fé, Lei, promessa e pertencimento ao povo de Deus. A palavra não deve ser lida apenas como uma descrição de melhora moral: o debate também envolve reconhecimento, perdão e a condição de quem é aceito como justo.",
-          "As tradições cristãs divergem na maneira de relacionar declaração de justiça, transformação interior e participação na vida de Cristo. A Confissão de Augsburgo enfatiza a aceitação por causa de Cristo mediante a fé; a tradição metodista distingue justificação e santificação sem romper sua relação. A discussão sobre obras depende dessa diferença de enquadramento: obras como origem do merecimento, como expressão da fé e como dimensão de uma vida transformada não são a mesma afirmação."
+          "As tradições cristãs divergem na maneira de relacionar declaração de justiça e transformação interior. Augsburgo IV enfatiza aceitação por causa de Cristo mediante a fé; Tomás, na Suma I–II, questão 113, trata também da passagem da injustiça à justiça. Obras como causa de aceitação e como fruto da fé são afirmações distintas. Este fundamento usa fontes históricas e confessionais, sem apagar a divergência entre elas."
         ],
         "references": [
           "augsburg",
-          "wesley",
+          "aquinas-justification",
           "westminster"
         ],
         "foundation": [
@@ -11400,10 +13124,10 @@
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "The Wesleyan Concept of Grace",
-                "url": "https://www.umc.org/content/the-wesleyan-concept-of-grace",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição metodista — graça e santificação",
+                "title": "Tomás de Aquino — Suma I–II, questão 113: justificação",
+                "url": "https://www.newadvent.org/summa/2113.htm",
+                "locator": "Suma Teológica I–II, q.113, artigos 1–6",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.113, especialmente artigos 1–6",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
@@ -11452,11 +13176,11 @@
         "title": "Santificação",
         "paragraphs": [
           "Santificação é a linguagem da consagração e da transformação da vida em relação a Deus. Ela envolve tanto pertencimento quanto formação de disposições, ações e relações. Nos textos cristãos, o tema aparece associado ao Espírito, à comunhão e à prática do amor, e não apenas a um aperfeiçoamento individual isolado.",
-          "Há tradições que distinguem uma santificação inicial de um desenvolvimento ao longo da vida. A herança wesleyana enfatiza a graça santificadora e o amor a Deus e ao próximo; outras tradições organizam a discussão de modo diferente. Essa diversidade ajuda a compreender por que termos como perfeição, crescimento e santidade precisam ser explicados em seu contexto, em vez de serem tratados como sinônimos de ausência de limitações humanas."
+          "Augsburgo VI relaciona a fé aos bons frutos; o Catecismo católico, §§2012–2016, apresenta a vocação à santidade e à caridade. Regras culturais e aparência de rigor não bastam para demonstrar essa transformação. É necessário examinar a relação entre graça, obediência e amor, sem converter disciplina em preço da salvação."
         ],
         "references": [
-          "wesley",
-          "augsburg"
+          "augsburg-obedience",
+          "catechism-grace"
         ],
         "foundation": [
           {
@@ -11466,18 +13190,18 @@
             "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
             "sources": [
               {
-                "title": "The Wesleyan Concept of Grace",
-                "url": "https://www.umc.org/content/the-wesleyan-concept-of-grace",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição metodista — graça e santificação",
+                "title": "Confissão de Augsburgo VI — nova obediência",
+                "url": "https://bookofconcord.org/augsburg-confession/of-new-obedience/",
+                "locator": "Confissão de Augsburgo, artigo VI",
+                "perspective": "Fonte confessional luterana; tradução inglesa; artigo VI",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Confissão de Augsburgo — texto e artigos",
-                "url": "https://bookofconcord.org/augsburg-confession/",
-                "locator": "Artigos pertinentes ao tema; IV e VI para justificação e obediência",
-                "perspective": "Fonte primária luterana",
+                "title": "Catecismo católico — graça, justificação e santidade, §§1987–2029",
+                "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html",
+                "locator": "Catecismo da Igreja Católica, §§1987–2029",
+                "perspective": "Autodescrição magisterial católica em português; não consenso de todas as tradições",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               }
@@ -11488,7 +13212,7 @@
         "deepening": {
           "analysis": "Santificação envolve direção da vida e formação de hábitos, não apenas momentos de intensidade religiosa. Diferencie consagração, crescimento moral e consumação: podem ser articulados, mas respondem a perguntas diferentes. A linguagem de santidade também é comunitária; relações injustas não deixam de importar porque alguém descreve uma experiência interior de proximidade com Deus.",
           "caseStudy": "Em Romanos 6:1–14, acompanhe a objeção inicial e a relação entre união com Cristo e ação concreta. Compare Gálatas 5:13–26, observando liberdade, serviço e fruto do Espírito. Não transforme uma lista de virtudes em instrumento para diagnosticar a vida espiritual de outras pessoas sem conhecer seu contexto.",
-          "reflection": "Explique uma relação entre graça e prática usando as duas unidades. Distinga o que o texto afirma da disciplina pessoal que você propõe adotar. Ao consultar uma fonte wesleyana ou luterana, registre como ela relaciona justificação e santificação e qual problema a distinção procura resolver."
+          "reflection": "Explique uma relação entre graça e prática usando as duas unidades. Distinga o que o texto afirma da disciplina pessoal que você propõe adotar. Compare Augsburgo VI com o Catecismo, §§2012–2016, registrando como relacionam fé, obediência e santidade sem pressupor identidade doutrinária."
         },
         "passages": [
           {
@@ -11901,11 +13625,11 @@
         "title": "Justificação",
         "paragraphs": [
           "Justificação é a linguagem da relação entre justiça, pecado e acolhimento por Deus. Em Paulo, ela aparece em argumentos sobre fé, Lei, promessa e pertencimento ao povo de Deus. A palavra não deve ser lida apenas como uma descrição de melhora moral: o debate também envolve reconhecimento, perdão e a condição de quem é aceito como justo.",
-          "As tradições cristãs divergem na maneira de relacionar declaração de justiça, transformação interior e participação na vida de Cristo. A Confissão de Augsburgo enfatiza a aceitação por causa de Cristo mediante a fé; a tradição metodista distingue justificação e santificação sem romper sua relação. A discussão sobre obras depende dessa diferença de enquadramento: obras como origem do merecimento, como expressão da fé e como dimensão de uma vida transformada não são a mesma afirmação."
+          "As tradições cristãs divergem na maneira de relacionar declaração de justiça e transformação interior. Augsburgo IV enfatiza aceitação por causa de Cristo mediante a fé; Tomás, na Suma I–II, questão 113, trata também da passagem da injustiça à justiça. Obras como causa de aceitação e como fruto da fé são afirmações distintas. Este fundamento usa fontes históricas e confessionais, sem apagar a divergência entre elas."
         ],
         "references": [
           "augsburg",
-          "wesley",
+          "aquinas-justification",
           "westminster"
         ],
         "foundation": [
@@ -11924,10 +13648,10 @@
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "The Wesleyan Concept of Grace",
-                "url": "https://www.umc.org/content/the-wesleyan-concept-of-grace",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição metodista — graça e santificação",
+                "title": "Tomás de Aquino — Suma I–II, questão 113: justificação",
+                "url": "https://www.newadvent.org/summa/2113.htm",
+                "locator": "Suma Teológica I–II, q.113, artigos 1–6",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.113, especialmente artigos 1–6",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
@@ -11976,11 +13700,11 @@
         "title": "Santificação",
         "paragraphs": [
           "Santificação é a linguagem da consagração e da transformação da vida em relação a Deus. Ela envolve tanto pertencimento quanto formação de disposições, ações e relações. Nos textos cristãos, o tema aparece associado ao Espírito, à comunhão e à prática do amor, e não apenas a um aperfeiçoamento individual isolado.",
-          "Há tradições que distinguem uma santificação inicial de um desenvolvimento ao longo da vida. A herança wesleyana enfatiza a graça santificadora e o amor a Deus e ao próximo; outras tradições organizam a discussão de modo diferente. Essa diversidade ajuda a compreender por que termos como perfeição, crescimento e santidade precisam ser explicados em seu contexto, em vez de serem tratados como sinônimos de ausência de limitações humanas."
+          "Augsburgo VI relaciona a fé aos bons frutos; o Catecismo católico, §§2012–2016, apresenta a vocação à santidade e à caridade. Regras culturais e aparência de rigor não bastam para demonstrar essa transformação. É necessário examinar a relação entre graça, obediência e amor, sem converter disciplina em preço da salvação."
         ],
         "references": [
-          "wesley",
-          "augsburg"
+          "augsburg-obedience",
+          "catechism-grace"
         ],
         "foundation": [
           {
@@ -11990,18 +13714,18 @@
             "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
             "sources": [
               {
-                "title": "The Wesleyan Concept of Grace",
-                "url": "https://www.umc.org/content/the-wesleyan-concept-of-grace",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição metodista — graça e santificação",
+                "title": "Confissão de Augsburgo VI — nova obediência",
+                "url": "https://bookofconcord.org/augsburg-confession/of-new-obedience/",
+                "locator": "Confissão de Augsburgo, artigo VI",
+                "perspective": "Fonte confessional luterana; tradução inglesa; artigo VI",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "Confissão de Augsburgo — texto e artigos",
-                "url": "https://bookofconcord.org/augsburg-confession/",
-                "locator": "Artigos pertinentes ao tema; IV e VI para justificação e obediência",
-                "perspective": "Fonte primária luterana",
+                "title": "Catecismo católico — graça, justificação e santidade, §§1987–2029",
+                "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html",
+                "locator": "Catecismo da Igreja Católica, §§1987–2029",
+                "perspective": "Autodescrição magisterial católica em português; não consenso de todas as tradições",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               }
@@ -12012,7 +13736,7 @@
         "deepening": {
           "analysis": "Santificação envolve direção da vida e formação de hábitos, não apenas momentos de intensidade religiosa. Diferencie consagração, crescimento moral e consumação: podem ser articulados, mas respondem a perguntas diferentes. A linguagem de santidade também é comunitária; relações injustas não deixam de importar porque alguém descreve uma experiência interior de proximidade com Deus.",
           "caseStudy": "Em Romanos 6:1–14, acompanhe a objeção inicial e a relação entre união com Cristo e ação concreta. Compare Gálatas 5:13–26, observando liberdade, serviço e fruto do Espírito. Não transforme uma lista de virtudes em instrumento para diagnosticar a vida espiritual de outras pessoas sem conhecer seu contexto.",
-          "reflection": "Explique uma relação entre graça e prática usando as duas unidades. Distinga o que o texto afirma da disciplina pessoal que você propõe adotar. Ao consultar uma fonte wesleyana ou luterana, registre como ela relaciona justificação e santificação e qual problema a distinção procura resolver."
+          "reflection": "Explique uma relação entre graça e prática usando as duas unidades. Distinga o que o texto afirma da disciplina pessoal que você propõe adotar. Compare Augsburgo VI com o Catecismo, §§2012–2016, registrando como relacionam fé, obediência e santidade sem pressupor identidade doutrinária."
         },
         "passages": [
           {
@@ -12042,12 +13766,12 @@
         "title": "Eleição / predestinação",
         "paragraphs": [
           "Eleição é a linguagem da escolha divina; predestinação trata da relação entre essa escolha e o destino humano. Os debates discutem a iniciativa de Deus, a fé, a liberdade e a perseverança. A doutrina não pode ser reduzida à ideia cotidiana de que tudo acontece por acaso ou de que cada ação humana é irrelevante.",
-          "Na tradição reformada, os Cânones de Dort articulam a eleição em uma controvérsia específica com posições remonstrantes. Tradições wesleyanas organizam de outra maneira a relação entre graça e resposta. O sentido de uma afirmação depende também de a eleição ser tratada individualmente, comunitariamente ou em relação à vocação histórica de um povo."
+          "Dort e Westminster articulam a eleição no quadro reformado; Tomás examina a predestinação na Suma I, questão 23. A comparação deve esclarecer providência, causas, vontade e responsabilidade, sem tratar toda referência à eleição como fatalismo ou presumir consenso entre as tradições."
         ],
         "references": [
           "dort",
           "westminster",
-          "wesley"
+          "aquinas-predestination"
         ],
         "foundation": [
           {
@@ -12073,10 +13797,10 @@
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               },
               {
-                "title": "The Wesleyan Concept of Grace",
-                "url": "https://www.umc.org/content/the-wesleyan-concept-of-grace",
-                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
-                "perspective": "Exposição metodista — graça e santificação",
+                "title": "Tomás de Aquino — Suma I, questão 23: predestinação",
+                "url": "https://www.newadvent.org/summa/1023.htm",
+                "locator": "Suma Teológica I, q.23, artigos 1–8",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.23, artigos 1–8",
                 "supports": "Leitura de referência para o problema apresentado neste capítulo.",
                 "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
               }
@@ -12087,7 +13811,7 @@
         "deepening": {
           "analysis": "Eleição envolve a iniciativa de Deus e a relação entre povo, pessoa, finalidade e resposta. Uma tese sobre o destino de indivíduos não deve ser automaticamente inserida em toda passagem sobre a escolha de uma comunidade. O debate também requer distinguir conhecer antecipadamente, querer, permitir e causar: esses verbos não resolvem sozinhos a questão.",
           "caseStudy": "Em Efésios 1:3–14, observe a linguagem coletiva, a relação com Cristo e as finalidades apresentadas. Leia Romanos 9–11 como uma discussão extensa antes de selecionar um exemplo isolado. Uma conclusão sobre eleição precisa explicar qual problema o autor enfrenta e o alcance de sua resposta.",
-          "reflection": "Compare Dort e uma exposição wesleyana em uma pergunta: como se relacionam iniciativa divina e resposta humana? Registre os argumentos de cada fonte. Reconstrua uma objeção que seus defensores reconheceriam como séria, evitando traduzir a divergência simplesmente como uma tradição crê na graça e outra não."
+          "reflection": "Compare Dort e a Suma I, questão 23, em uma pergunta: como se relacionam iniciativa divina, causas e resposta humana? Registre os argumentos de cada fonte. Reconstrua uma objeção séria, evitando traduzir a divergência simplesmente como uma tradição crê na graça e outra não."
         },
         "passages": [
           {
@@ -14691,9 +16415,990 @@
           "caseStudy": "Escolha um tratado realmente disponível e registre título, códice, idioma e edição. Compare sua abertura com uma apresentação acadêmica, separando o que o texto afirma de categorias adotadas pelo pesquisador. Não reúna frases de tratados diferentes como se pertencessem a um sistema escrito por um único autor.",
           "reflection": "Apresente uma concepção de conhecimento, mundo ou salvação numa unidade delimitada. Cite o localizador e indique uma diferença em relação a outro texto. Se não houver tradução acessível, registre a lacuna em vez de afirmar que a mera presença do volume torna todo seu conteúdo compreendido."
         }
+      },
+      "historic:criteria": {
+        "id": "historic:criteria",
+        "title": "Cristianismo histórico: fundamento, tradição e divergência",
+        "paragraphs": [
+          "O ponto de partida deste percurso é o cristianismo trinitário e cristológico expresso pelos credos antigos: Deus não é uma força disponível para manipulação; Jesus Cristo não é apenas um mestre de prosperidade; a salvação não se reduz a desempenho religioso. Niceia e Calcedônia oferecem critérios identificáveis para discutir quem é Cristo. Receber um credo, entretanto, não torna todas as práticas posteriores de uma igreja igualmente antigas ou justificadas.",
+          "Catolicismo romano, ortodoxia bizantina e protestantismos confessionais não são uma doutrina única com nomes diferentes. Discordam sobre autoridade, justificação, sacramentos e outros temas. A palavra ortodoxia pode significar fidelidade ao padrão doutrinário de uma tradição; Igreja Ortodoxa designa uma comunhão histórica específica. A investigação deve declarar qual desses sentidos está usando.",
+          "Uma crítica doutrinária precisa apresentar a tese, a fonte que a defende, o critério empregado e a incompatibilidade demonstrada. Divergência entre duas confissões, erro de interpretação, abuso institucional e heresia trinitária não são categorias intercambiáveis. Este percurso adota uma curadoria histórica e confessional explícita, sem transformar a adesão a uma denominação numa condição para estudar ou registrar objeções."
+        ],
+        "references": [
+          "councils",
+          "oca-councils",
+          "augsburg"
+        ],
+        "passages": [
+          {
+            "label": "1 Coríntios 15:1–8",
+            "ref": {
+              "bookId": "1-corinthians",
+              "chapter": 15,
+              "verseStart": 1,
+              "verseEnd": 8,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "Criticar uma prática a partir de um credo exige demonstrar a ligação entre ambos. Um credo delimita afirmações centrais sobre Deus e Cristo; não oferece sozinho uma solução pronta para cada controvérsia institucional ou interpretação bíblica posterior.",
+          "caseStudy": "Considere uma pregação que chama Jesus apenas de exemplo de sucesso pessoal. Compare essa tese com a identidade confessada em Niceia e a obra anunciada em 1 Coríntios 15. A crítica deve enfrentar o conteúdo efetivamente dito, e não presumir a crença de todos os frequentadores.",
+          "reflection": "Redija uma tese que você considera incompatível com o credo, identifique a cláusula usada como critério e registre a resposta possível de seu defensor. Indique se a conclusão é conciliar, confessional ou uma inferência sua."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "The Seven Ecumenical Councils — documentos históricos",
+                "url": "https://www.ccel.org/ccel/schaff/npnf214.html",
+                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
+                "perspective": "Coleção documental em tradução histórica",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Os concílios — The Orthodox Faith",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/the-councils",
+                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
+                "perspective": "Autodescrição ortodoxa; recepção dos sete concílios",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Confissão de Augsburgo — texto e artigos",
+                "url": "https://bookofconcord.org/augsburg-confession/",
+                "locator": "Artigos pertinentes ao tema; IV e VI para justificação e obediência",
+                "perspective": "Fonte primária luterana",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:grace": {
+        "id": "historic:grace",
+        "title": "Graça: dom de Deus, não uma dívida contraída por ele",
+        "paragraphs": [
+          "Graça designa a iniciativa e o dom de Deus que não podem ser exigidos como pagamento por uma prestação humana. Dizer favor imerecido é um começo útil; ainda precisamos perguntar o que esse dom realiza. Efésios 2:1–10 liga salvação, fé e boas obras sem apresentar as obras como compra da salvação.",
+          "Na Suma I–II, questões 109 e 110, Tomás distingue o auxílio de Deus e o dom que transforma a pessoa. Isso impede reduzir a graça tanto a uma recompensa externa quanto a mera energia psicológica. Agostinho, em A graça e o livre-arbítrio, recusa usar a graça para dispensar os mandamentos ou a vontade para dispensar a graça. São formulações próprias, que não devem ser atribuídas indistintamente a todas as tradições.",
+          "A crítica à barganha religiosa é direta: se uma contribuição financeira, um jejum ou uma campanha obriga Deus a conceder prosperidade ou perdão, o dom foi transformado em contrato de cobrança. O problema não é simplesmente praticar uma disciplina ou sustentar uma comunidade; é atribuir a esse ato poder de comprar a ação divina."
+        ],
+        "references": [
+          "aquinas-grace-need",
+          "aquinas-grace-nature",
+          "augustine-grace-will"
+        ],
+        "passages": [
+          {
+            "label": "Efésios 2:1–10",
+            "ref": {
+              "bookId": "ephesians",
+              "chapter": 2,
+              "verseStart": 1,
+              "verseEnd": 10,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "O contraste decisivo é entre dom e pretensão de crédito contra Deus. Uma disciplina pode expressar gratidão e formação espiritual; ela muda de sentido quando passa a ser apresentada como instrumento que garante uma vantagem divina calculável.",
+          "caseStudy": "Examine a frase: quem ofertar este valor receberá uma resposta financeira garantida. Escreva as premissas que ligariam o pagamento à promessa e procure sua sustentação na passagem inteira, em vez de aceitar um versículo recortado como recibo da transação.",
+          "reflection": "Compare Efésios 2 com uma questão da Suma e registre separadamente iniciativa divina, fé e obras. Formule uma crítica à barganha sem concluir que todo ato de doação, oração ou disciplina seja necessariamente uma tentativa de compra."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Tomás de Aquino — Suma I–II, questão 109: necessidade da graça",
+                "url": "https://www.newadvent.org/summa/2109.htm",
+                "locator": "Suma Teológica I–II, q.109, artigos 1–10",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.109, artigos 1–10",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Tomás de Aquino — Suma I–II, questão 110: natureza da graça",
+                "url": "https://www.newadvent.org/summa/2110.htm",
+                "locator": "Suma Teológica I–II, q.110, artigos 1–4",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.110, artigos 1–4",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Agostinho — A graça e o livre-arbítrio",
+                "url": "https://www.newadvent.org/fathers/1510.htm",
+                "locator": "A graça e o livre-arbítrio, capítulos 2–5 e 16–17",
+                "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 2–5 e 16–17",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:justification": {
+        "id": "historic:justification",
+        "title": "Justificação: acolhimento por Deus e justiça em Cristo",
+        "paragraphs": [
+          "Justificação responde à condição do pecador diante de Deus. Romanos 3:21–31 situa o argumento na justiça de Deus manifestada em Cristo, e Romanos 4 contrasta a lógica da dívida com a do dom. Melhorar hábitos e ser justificado não são expressões automaticamente equivalentes.",
+          "A Confissão de Augsburgo IV afirma que a pessoa é recebida por causa de Cristo, mediante a fé, e não pelos próprios méritos. Tomás, na Suma I–II, questão 113, trata a justificação também como movimento da injustiça para a justiça, incluindo remissão e transformação. Essa diferença de construção importa: não se deve apagar a controvérsia entre imputação, renovação e sua relação com a fé.",
+          "Uma lista de proibições pode regular uma comunidade; não demonstra que a pessoa adquiriu justiça diante de Deus. Da mesma forma, repetir uma fórmula de aceitação religiosa não resolve por si só todas as questões de fé, arrependimento e perseverança. A crítica ao legalismo atinge a pretensão de produzir aceitação divina pelo desempenho, sem tornar indiferente a vida ética."
+        ],
+        "references": [
+          "augsburg-justification",
+          "aquinas-justification",
+          "calvin-justification"
+        ],
+        "passages": [
+          {
+            "label": "Romanos 3:21–31",
+            "ref": {
+              "bookId": "romans",
+              "chapter": 3,
+              "verseStart": 21,
+              "verseEnd": 31,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "Romanos 4:1–12",
+            "ref": {
+              "bookId": "romans",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 12,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "A comparação deve perguntar o que cada fonte afirma que acontece na justificação e por que acontece. Concordar no uso da palavra graça não elimina diferenças sobre a justiça comunicada, a declaração de justiça ou a relação entre fé e renovação.",
+          "caseStudy": "Uma comunidade afirma que vestuário rigoroso prova quem é aceito por Deus; outra afirma que uma decisão passada torna irrelevante a conduta presente. Compare ambas com as fontes indicadas e mostre qual premissa de cada argumento precisa ser defendida.",
+          "reflection": "Escreva uma comparação entre Augsburgo IV e Suma I–II, questão 113. Identifique um acordo, uma divergência real e uma caricatura que você precisou abandonar. Não use a síntese do aplicativo como citação literal de nenhuma das obras."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Confissão de Augsburgo IV — justificação",
+                "url": "https://bookofconcord.org/augsburg-confession/of-justification/",
+                "locator": "Confissão de Augsburgo, artigo IV",
+                "perspective": "Fonte confessional luterana; tradução inglesa; artigo IV",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Tomás de Aquino — Suma I–II, questão 113: justificação",
+                "url": "https://www.newadvent.org/summa/2113.htm",
+                "locator": "Suma Teológica I–II, q.113, artigos 1–6",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.113, especialmente artigos 1–6",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Calvino — Institutas III.11: justificação",
+                "url": "https://www.ccel.org/ccel/calvin/institutes.v.xii.html",
+                "locator": "Institutas III.11",
+                "perspective": "Fonte reformada em tradução histórica; capítulo externo, não confundido com o volume local",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:sanctification": {
+        "id": "historic:sanctification",
+        "title": "Santificação: transformação da vida, não aparência de superioridade",
+        "paragraphs": [
+          "Santificação inclui consagração e transformação da vida em relação a Deus. Romanos 6 associa a novidade de vida à união com Cristo; Gálatas 5 contrapõe obras da carne e fruto do Espírito. A questão é mais profunda que produzir a imagem social de uma pessoa religiosa.",
+          "Augsburgo VI relaciona a fé com bons frutos e recusa transformar as obras no preço da justificação. O Catecismo católico, §§2012–2016, articula vocação à santidade, caridade e caminhada espiritual. Essas fontes permitem criticar tanto a confiança no próprio desempenho quanto a ideia de que a graça torna dispensável a transformação moral.",
+          "Restrição de aparência, intensidade emocional e visibilidade no culto não são medidas suficientes de santidade. Uma regra pode ter finalidade disciplinar legítima, mas precisa ser distinguida de mandamento universal. Quando diferenças culturais viram escala de pureza e poder sobre os outros, o exame deve perguntar quais virtudes e quais frutos foram efetivamente cultivados."
+        ],
+        "references": [
+          "augsburg-obedience",
+          "catechism-grace"
+        ],
+        "passages": [
+          {
+            "label": "Romanos 6:1–14",
+            "ref": {
+              "bookId": "romans",
+              "chapter": 6,
+              "verseStart": 1,
+              "verseEnd": 14,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "Gálatas 5:13–26",
+            "ref": {
+              "bookId": "galatians",
+              "chapter": 5,
+              "verseStart": 13,
+              "verseEnd": 26,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "Disciplina e legalismo não se distinguem apenas pela severidade. Examine a finalidade, a autoridade invocada e a relação atribuída à salvação. Uma prática de formação vira legalismo quando seu cumprimento é convertido em causa de superioridade ou direito à graça.",
+          "caseStudy": "Compare uma regra comunitária sobre roupa com uma exigência de honestidade no uso de dinheiro. Pergunte como cada uma é sustentada e se uma convenção local está sendo elevada a condição de salvação. A existência de tradição não dispensa esse exame.",
+          "reflection": "Escolha uma prática da sua comunidade e avalie sua relação com caridade, domínio próprio e justiça. Diferencie uma preferência cultural, uma disciplina voluntária e uma obrigação moral; registre a fonte utilizada para cada classificação."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Confissão de Augsburgo VI — nova obediência",
+                "url": "https://bookofconcord.org/augsburg-confession/of-new-obedience/",
+                "locator": "Confissão de Augsburgo, artigo VI",
+                "perspective": "Fonte confessional luterana; tradução inglesa; artigo VI",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Catecismo católico — graça, justificação e santidade, §§1987–2029",
+                "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html",
+                "locator": "Catecismo da Igreja Católica, §§1987–2029",
+                "perspective": "Autodescrição magisterial católica em português; não consenso de todas as tradições",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:redemption": {
+        "id": "historic:redemption",
+        "title": "Redenção: libertação do pecado e da morte em Cristo",
+        "paragraphs": [
+          "Redenção é linguagem de resgate e libertação. No testemunho cristão, sua referência decisiva é a obra de Cristo em favor dos seres humanos. Não equivale à promessa de imunidade contra doença, pobreza, perseguição ou luto.",
+          "A exposição Redemption, da Orthodox Church in America, relaciona a entrega voluntária de Cristo ao enfrentamento do pecado e da morte. Sacrifício, vitória e reconciliação podem iluminar dimensões distintas da mesma obra. Não se deve atribuir automaticamente uma teoria completa a todo texto que contenha sangue, preço ou resgate.",
+          "Uma leitura centrada apenas em vencer financeiramente substitui o problema tratado: em vez de escravidão ao pecado e morte, apresenta falta de êxito como o mal fundamental. Colossenses 2:13–15 permite confrontar essa redução. A objeção não é que necessidades materiais sejam irrelevantes; é que elas não esgotam a redenção anunciada."
+        ],
+        "references": [
+          "oca-redemption",
+          "atonement"
+        ],
+        "passages": [
+          {
+            "label": "Colossenses 2:13–15",
+            "ref": {
+              "bookId": "colossians",
+              "chapter": 2,
+              "verseStart": 13,
+              "verseEnd": 15,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "Marcos 10:35–45",
+            "ref": {
+              "bookId": "mark",
+              "chapter": 10,
+              "verseStart": 35,
+              "verseEnd": 45,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "Uma explicação da cruz deve indicar qual problema enfrenta: culpa, cativeiro, morte, alienação ou mais de um desses aspectos. Reconhecer várias imagens não autoriza apagar diferenças entre teorias, nem confundir a obra de Cristo com uma técnica de melhora de vida.",
+          "caseStudy": "Leia a discussão sobre grandeza em Marcos 10 antes da frase sobre resgate. Compare servir e entregar a vida com a promessa de uma liderança que oferece poder e privilégios. Identifique onde a aplicação proposta mantém ou inverte o movimento do texto.",
+          "reflection": "Reconstrua uma explicação de redenção com duas imagens bíblicas e uma fonte identificada. Diga quais questões ela esclarece e quais ficam abertas, sem apresentar prosperidade material como comprovação automática da participação na obra de Cristo."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "The Orthodox Faith — Redenção",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/redemption",
+                "locator": "The Orthodox Faith, volume I, Symbol of Faith: Redemption",
+                "perspective": "Exposição ortodoxa bizantina da OCA em inglês; entrega de Cristo e salvação",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Atonement — Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/atonement/index.html",
+                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
+                "perspective": "Panorama acadêmico dos modelos de expiação e suas objeções",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:predestination": {
+        "id": "historic:predestination",
+        "title": "Predestinação: eleição, providência e responsabilidade",
+        "paragraphs": [
+          "Predestinação examina a relação entre o propósito de Deus e a salvação. Em Efésios 1, eleição é apresentada em Cristo e ligada à adoção e à santidade; em Romanos 8, o argumento situa a esperança no sofrimento e no propósito divino. Não é um diagnóstico que o leitor possa aplicar a indivíduos para decretar seu destino.",
+          "Tomás trata a predestinação na Suma I, questão 23, dentro da providência e da causalidade divina. Westminster III formula a eleição no quadro reformado. Comparar as duas fontes exige perguntar como o propósito divino se relaciona com causas, vontade e responsabilidade. Uma ordem de temas num manual não deve ser confundida com uma sequência temporal observável da ação de Deus.",
+          "O fatalismo conclui que agir, perseverar ou cuidar do próximo nada significa. Essa conclusão precisa de uma premissa adicional; não decorre simplesmente de confessar providência ou eleição. A crítica também deve impedir o uso pastoral de predestinação como ameaça para assegurar obediência a um dirigente."
+        ],
+        "references": [
+          "aquinas-predestination",
+          "westminster",
+          "dort"
+        ],
+        "passages": [
+          {
+            "label": "Efésios 1:3–14",
+            "ref": {
+              "bookId": "ephesians",
+              "chapter": 1,
+              "verseStart": 3,
+              "verseEnd": 14,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "Romanos 8:18–30",
+            "ref": {
+              "bookId": "romans",
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 30,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "A disputa sobre eleição exige distinguir o objeto da escolha, sua causa e a relação com a resposta humana. Uma interpretação pode considerar a fé efeito da eleição; outra formula a relação de modo diferente. Nenhuma dessas posições se torna evidente apenas por repetir a palavra soberania.",
+          "caseStudy": "Um pregador deduz que quem o abandona demonstra não ter sido eleito. Identifique o salto entre doutrina da eleição e fidelidade a uma liderança particular. Pergunte qual fonte permitiria conhecer o decreto divino e se a conclusão pode ser refutada por evidências.",
+          "reflection": "Compare uma questão de Tomás com um capítulo confessional reformado. Registre a estrutura do argumento de cada um e uma objeção séria. Não atribua a todos os católicos, ortodoxos ou protestantes uma única explicação sobre predestinação."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Tomás de Aquino — Suma I, questão 23: predestinação",
+                "url": "https://www.newadvent.org/summa/1023.htm",
+                "locator": "Suma Teológica I, q.23, artigos 1–8",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.23, artigos 1–8",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Confissão de Westminster",
+                "url": "https://opc.org/wcf.html",
+                "locator": "Recensão da OPC; identificar o capítulo consultado",
+                "perspective": "Fonte primária reformada, recensão da OPC",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Cânones de Dort — texto integral",
+                "url": "https://www.crcna.org/welcome/beliefs/confessions/canons-dort",
+                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
+                "perspective": "Fonte primária reformada, publicada pela CRCNA",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:regeneration": {
+        "id": "historic:regeneration",
+        "title": "Regeneração: novo nascimento e limites do decisionismo",
+        "paragraphs": [
+          "Regeneração designa o novo nascimento, a renovação da vida atribuída à ação divina. João 3:1–8 e Tito 3:3–7 colocam esse tema em relação ao Espírito. Uma decisão humana pode expressar uma resposta; a existência de uma decisão pública não comprova por si só toda a realidade que o termo regeneração pretende descrever.",
+          "A distinção é importante para avaliar o decisionismo: se o rito de levantar a mão ou repetir uma oração funciona como garantia automática do novo nascimento, um sinal observável foi tomado como prova suficiente de uma realidade espiritual. Isso não demonstra que toda oração de conversão seja falsa; demonstra a fragilidade da equivalência automática.",
+          "Em O espírito e a letra, Agostinho contrapõe a capacidade de reconhecer um preceito à obra que torna possível amar e viver o bem. Em Westminster X, a vocação eficaz é descrita como ação divina que renova. Essas fontes servem para questionar a redução da regeneração a uma técnica de persuasão ou mero compromisso de melhorar o comportamento."
+        ],
+        "references": [
+          "augustine-spirit-letter",
+          "westminster"
+        ],
+        "passages": [
+          {
+            "label": "João 3:1–8",
+            "ref": {
+              "bookId": "john",
+              "chapter": 3,
+              "verseStart": 1,
+              "verseEnd": 8,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "Tito 3:3–7",
+            "ref": {
+              "bookId": "titus",
+              "chapter": 3,
+              "verseStart": 3,
+              "verseEnd": 7,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "A crítica ao decisionismo enfrenta uma inferência, não a sinceridade íntima de todas as pessoas que participaram de um apelo. Diferencie a resposta externa, a autointerpretação de quem responde e a afirmação teológica sobre a origem e os efeitos da nova vida.",
+          "caseStudy": "Uma campanha relata centenas de decisões e apresenta esse número como centenas de regenerações comprovadas. Identifique o que foi realmente observado. Considere quais sinais de discipulado e mudança podem ser acompanhados e por que nem eles tornam o coração de alguém completamente transparente.",
+          "reflection": "Leia João 3 e Tito 3 no contexto. Separe sujeito da ação, imagens utilizadas e efeitos descritos. Formule uma crítica ao uso de estatísticas de decisão como certificado de regeneração sem desqualificar a experiência pessoal dos participantes."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Agostinho — O espírito e a letra",
+                "url": "https://www.newadvent.org/fathers/1502.htm",
+                "locator": "O espírito e a letra, capítulos 3–5 e 21–22",
+                "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 3–5 e 21–22",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Confissão de Westminster",
+                "url": "https://opc.org/wcf.html",
+                "locator": "Recensão da OPC; identificar o capítulo consultado",
+                "perspective": "Fonte primária reformada, recensão da OPC",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:freedom": {
+        "id": "historic:freedom",
+        "title": "Livre-arbítrio: vontade, graça e liberdade curada",
+        "paragraphs": [
+          "Livre-arbítrio nomeia a questão da vontade humana e de sua capacidade de agir. Dizer que há escolha não responde ainda se a vontade pode iniciar a salvação sem graça, se resiste à graça ou como é transformada. Liberdade civil, responsabilidade moral e conversão precisam ser distinguidas.",
+          "Augsburgo XVIII admite capacidade em questões civis e recusa atribuir à vontade sem o Espírito a produção da justiça espiritual. Agostinho sustenta a necessidade de graça sem dispensar a vontade. Na linguagem católica sobre liberdade, §§1730–1742 do Catecismo, responsabilidade e libertação do pecado não são inimigas. As diferenças entre essas exposições não devem ser resolvidas trocando tudo por uma única palavra: sinergia ou monergismo.",
+          "É inadequado equiparar liberdade à independência absoluta de Deus, ou dependência da graça à ausência de responsabilidade. Também é inadequado usar a soberania de Deus para justificar coerção religiosa. A tese sobre como a vontade é salva deve ser examinada separadamente do direito de um líder de impor escolhas."
+        ],
+        "references": [
+          "augsburg-free-will",
+          "augustine-grace-will",
+          "catechism-freedom"
+        ],
+        "passages": [
+          {
+            "label": "Filipenses 2:12–16",
+            "ref": {
+              "bookId": "philippians",
+              "chapter": 2,
+              "verseStart": 12,
+              "verseEnd": 16,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "A pergunta relevante não é apenas se o ser humano escolhe, mas que capacidade essa escolha pressupõe e de onde ela vem. Defina vontade, auxílio divino e responsabilidade antes de discutir uma posição, evitando que os termos mudem de sentido durante o argumento.",
+          "caseStudy": "Compare duas frases: Deus opera em vós; trabalhai na vossa salvação. Leia como convivem em Filipenses 2, observando o contexto comunitário. Não transforme a segunda em autonomia salvadora nem a primeira em autorização para abandonar a responsabilidade.",
+          "reflection": "Registre uma comparação entre Augsburgo XVIII e Agostinho. Identifique o que cada fonte permite afirmar sobre vontade e graça e onde uma conclusão sua ultrapassa a fonte. Acrescente uma objeção que não dependa de caricaturar o interlocutor."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Confissão de Augsburgo XVIII — livre-arbítrio",
+                "url": "https://bookofconcord.org/augsburg-confession/of-free-will/",
+                "locator": "Confissão de Augsburgo, artigo XVIII",
+                "perspective": "Fonte confessional luterana; tradução inglesa; artigo XVIII",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Agostinho — A graça e o livre-arbítrio",
+                "url": "https://www.newadvent.org/fathers/1510.htm",
+                "locator": "A graça e o livre-arbítrio, capítulos 2–5 e 16–17",
+                "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 2–5 e 16–17",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Catecismo católico — liberdade, §§1730–1742",
+                "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html",
+                "locator": "Catecismo da Igreja Católica, §§1730–1742",
+                "perspective": "Autodescrição magisterial católica em português; responsabilidade e liberdade",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:glorification": {
+        "id": "historic:glorification",
+        "title": "Glorificação: ressurreição e consumação, não fuga da criação",
+        "paragraphs": [
+          "Glorificação é a consumação da salvação, ligada à participação na vida de Cristo e à esperança da ressurreição. Romanos 8 reúne sofrimento presente, redenção do corpo e esperança. A consumação não é demonstrada pela ausência atual de fragilidade, nem pela posição social adquirida por um fiel.",
+          "Na exposição ortodoxa sobre vida eterna, a comunhão com Deus é apresentada em continuidade com a vida em Cristo. A linguagem de participação não apaga a distinção entre Criador e criatura. Glorificação, portanto, não autoriza concluir que a pessoa se torna um deus autônomo ou passa a comandar a realidade pela própria palavra.",
+          "A esperança cristã inclui o corpo e a criação. A expressão não pertencer a este mundo pode orientar uma crítica à idolatria do poder e da posse; não justifica desprezar a vida concreta, abandonar quem sofre ou converter a fé numa busca de conhecimento secreto que tornaria alguns humanos superiores aos demais."
+        ],
+        "references": [
+          "oca-eternal-life",
+          "oca-judgment"
+        ],
+        "passages": [
+          {
+            "label": "Romanos 8:18–25",
+            "ref": {
+              "bookId": "romans",
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 25,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "1 Coríntios 15:35–58",
+            "ref": {
+              "bookId": "1-corinthians",
+              "chapter": 15,
+              "verseStart": 35,
+              "verseEnd": 58,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "Uma esperança de transformação precisa esclarecer o que permanece e o que é renovado. Ressurreição e sobrevivência de uma alma desencarnada não são afirmações idênticas. A promessa de comunhão com Deus também não equivale à dissolução da pessoa em uma força impessoal.",
+          "caseStudy": "Uma mensagem chama a doença de prova de falta de fé porque o cristão já deveria viver sem limites. Confronte a tese com a espera pela redenção do corpo em Romanos 8. Diferencie esperança futura e cuidado presente sem negar o sofrimento real.",
+          "reflection": "Escreva uma síntese sobre glorificação que preserve corpo, comunidade e esperança. Identifique o que ela contesta no triunfalismo e quais questões sobre a vida futura continuam sendo objeto de interpretação confessional e não descrição empírica disponível."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "The Orthodox Faith — Vida eterna",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/eternal-life",
+                "locator": "The Orthodox Faith, volume I, Symbol of Faith: Eternal Life",
+                "perspective": "Exposição ortodoxa bizantina da OCA em inglês; comunhão e esperança",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "The Orthodox Faith — Judgment",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/judgment",
+                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
+                "perspective": "Exposição ortodoxa sobre ressurreição, esperança e juízo",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:finney": {
+        "id": "historic:finney",
+        "title": "Finney e regeneração: crítica de uma tese, não culto ao pregador",
+        "paragraphs": [
+          "Charles Grandison Finney é estudado aqui como objeto de exame crítico, não como referência normativa para os fundamentos. Nas Lectures XXVIII e XXIX de sua Systematic Theology, há uma discussão explícita sobre mudança moral, agência e evidências da regeneração. A leitura deve separar as teorias que ele relata das teses que efetivamente defende.",
+          "O problema crítico é saber se a descrição da nova vida como mudança da intenção dominante dá conta da linguagem bíblica e das formulações históricas sobre graça. A comparação com Agostinho e com a vocação eficaz reformada permite formular objeções à redução voluntarista. Ela não autoriza dizer que Finney simplesmente negou qualquer ação do Espírito: essa acusação exigiria demonstrar algo diferente no texto.",
+          "Wesley não é Finney, e nem todo pentecostal é finneyano. O fato de autores participarem de histórias de renovação religiosa não demonstra identidade doutrinária ou dependência direta. Neste percurso, eles deixam de organizar as aulas gerais de salvação; documentos permanecem consultáveis para história, contraste e crítica, sem se tornarem recomendações de discipulado."
+        ],
+        "references": [
+          "finney-regeneration",
+          "finney-evidence",
+          "augustine-spirit-letter"
+        ],
+        "passages": [
+          {
+            "label": "Tito 3:3–7",
+            "ref": {
+              "bookId": "titus",
+              "chapter": 3,
+              "verseStart": 3,
+              "verseEnd": 7,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "A objeção à redução da regeneração a uma mudança voluntária deve comparar conceitos de pecado, vontade e ação divina. Demonstrar que uma explicação é insuficiente exige reconstruí-la antes. Uma crítica forte pode ser precisa sem transformar semelhança de vocabulário em uma genealogia automática.",
+          "caseStudy": "Leia primeiro a seção em que Finney enumera teorias concorrentes e depois sua posição. Marque quem está falando em cada trecho. Sem essa separação, uma citação de uma teoria rejeitada pode acabar usada como se fosse a própria doutrina do autor.",
+          "reflection": "Formule uma objeção ao conceito de regeneração examinado e responda à melhor defesa que encontrar no próprio texto. Indique qual tradição sustenta seu critério. Não confunda retirada da recomendação pedagógica com apagamento da documentação histórica."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Finney — Systematic Theology, Lecture XXVIII: Regeneration",
+                "url": "https://www.ccel.org/ccel/finney/theology.iv.xxvii.html",
+                "locator": "Systematic Theology, Lecture XXVIII, seção XI",
+                "perspective": "Objeto de crítica documental; teorias da regeneração; não recomendação normativa",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Finney — Systematic Theology, Lecture XXIX: Evidences of Regeneration",
+                "url": "https://www.ccel.org/ccel/finney/theology.iv.xxviii.html",
+                "locator": "Systematic Theology, Lecture XXIX, seções I–II",
+                "perspective": "Objeto de crítica documental; evidências da regeneração; não recomendação normativa",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Agostinho — O espírito e a letra",
+                "url": "https://www.newadvent.org/fathers/1502.htm",
+                "locator": "O espírito e a letra, capítulos 3–5 e 21–22",
+                "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 3–5 e 21–22",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:syncretism": {
+        "id": "historic:syncretism",
+        "title": "Discernir sincretismos: culto, mediação e causalidade espiritual",
+        "paragraphs": [
+          "Para examinar sincretismo, descreva uma prática e a explicação que seus participantes dão a ela. A questão não se resolve pela origem cultural de uma música, uma roupa ou um gesto. É preciso perguntar que poder se atribui ao objeto, quem recebe culto, que mediação é invocada e como a prática se relaciona com a fé professada.",
+          "O Catecismo católico, §§2110–2117, distingue superstição, idolatria, adivinhação e magia. Aplicar essas categorias exige declarar que se trata de um critério católico e examinar a ação concreta. Uma crítica protestante a uma imagem e a distinção católica entre veneração e adoração precisam enfrentar os argumentos uma da outra, em vez de substituir a discussão por um rótulo.",
+          "Uma prática apresentada como cristã que promete controlar Deus ou seres espirituais por um procedimento pode ser criticada pela função atribuída à técnica, independentemente da aparência do culto. Já afirmar que uma comunidade copiou outra religião é uma hipótese histórica: exige documentos, contato e cronologia. Sem essa evidência, pode haver semelhança, mas não uma origem demonstrada."
+        ],
+        "references": [
+          "catechism-worship",
+          "councils"
+        ],
+        "passages": [
+          {
+            "label": "Atos 8:9–24",
+            "ref": {
+              "bookId": "acts",
+              "chapter": 8,
+              "verseStart": 9,
+              "verseEnd": 24,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "1 Coríntios 10:14–22",
+            "ref": {
+              "bookId": "1-corinthians",
+              "chapter": 10,
+              "verseStart": 14,
+              "verseEnd": 22,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "Avalie quatro perguntas: quem age, quem é cultuado, qual efeito é prometido e qual autoridade sustenta a prática. Essas perguntas permitem uma crítica doutrinária específica. Para afirmar influência histórica entre religiões, acrescentam-se fontes de transmissão; a semelhança observada não fornece essa prova sozinha.",
+          "caseStudy": "Compare duas situações: óleo como sinal de oração e cuidado; óleo vendido como garantia infalível de enriquecimento. O material pode ser igual, mas o poder atribuído a ele difere. Examine a promessa e o vínculo com a comunidade, sem concluir pela aparência do objeto.",
+          "reflection": "Escolha uma prática concreta e produza um parecer com descrição, fonte, critério confessional, conclusão e limite. Se mencionar espiritismo, umbanda ou outra religião, cite sua autodescrição e não use seu nome como explicação genérica de tudo que você rejeita."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Catecismo católico — superstição, idolatria e magia, §§2110–2117",
+                "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html",
+                "locator": "Catecismo da Igreja Católica, §§2110–2117",
+                "perspective": "Critério doutrinário católico em português; não prova de genealogia histórica entre religiões",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "The Seven Ecumenical Councils — documentos históricos",
+                "url": "https://www.ccel.org/ccel/schaff/npnf214.html",
+                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
+                "perspective": "Coleção documental em tradução histórica",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:prosperity": {
+        "id": "historic:prosperity",
+        "title": "Graça contra barganha: prosperidade, culpa e abuso espiritual",
+        "paragraphs": [
+          "Afirmar que toda riqueza comprova bênção e toda pobreza denuncia falta de fé cria uma teologia de mérito verificável pelo patrimônio. Essa inferência não decorre do simples reconhecimento de que bens materiais podem ser recebidos com gratidão. Ela converte desigualdade e sofrimento em julgamento automático sobre a relação de alguém com Deus.",
+          "Em 1 Timóteo 6:3–10, a relação entre piedade e lucro é objeto de crítica; em Atos 8, a pretensão de adquirir poder espiritual por dinheiro é enfrentada. O exame deve observar argumento e destinatários, sem usar esses textos para negar toda contribuição comunitária. A distinção central é entre sustento responsável e promessa de compra de benefício espiritual.",
+          "A mesma crítica vale dentro de qualquer tradição: uma oferta, devoção, voto ou campanha que obrigaria Deus a responder transforma a religião em mecanismo. A linguagem de graça oferece um critério para contestar essa pretensão. Investigar abuso requer ainda examinar condutas e evidências; uma incompatibilidade teológica não prova sozinha um crime ou a intenção íntima de um dirigente."
+        ],
+        "references": [
+          "aquinas-grace-need",
+          "catechism-worship"
+        ],
+        "passages": [
+          {
+            "label": "1 Timóteo 6:3–10",
+            "ref": {
+              "bookId": "1-timothy",
+              "chapter": 6,
+              "verseStart": 3,
+              "verseEnd": 10,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "Atos 8:18–24",
+            "ref": {
+              "bookId": "acts",
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 24,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "Uma promessa religiosa pode ser criticada por suas premissas sem que se conheça a intenção de quem a profere. Diferencie a tese de que dinheiro garante favor divino, a evidência de pressão financeira e uma acusação jurídica, que requer outro tipo de comprovação.",
+          "caseStudy": "Um anúncio promete retorno certo a quem doar e culpa a pessoa quando ele não ocorre. Reconstrua a promessa inicial e a explicação do fracasso. Pergunte se existe alguma situação que faria seus defensores reconhecerem o erro, ou se o argumento se protege culpando sempre o fiel.",
+          "reflection": "Produza uma resposta pastoral que critique a barganha e preserve a dignidade de quem sofreu com ela. Use a passagem completa e não conclua que uma vítima é responsável pelo abuso por não ter compreendido corretamente uma doutrina."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Tomás de Aquino — Suma I–II, questão 109: necessidade da graça",
+                "url": "https://www.newadvent.org/summa/2109.htm",
+                "locator": "Suma Teológica I–II, q.109, artigos 1–10",
+                "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.109, artigos 1–10",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "Catecismo católico — superstição, idolatria e magia, §§2110–2117",
+                "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html",
+                "locator": "Catecismo da Igreja Católica, §§2110–2117",
+                "perspective": "Critério doutrinário católico em português; não prova de genealogia histórica entre religiões",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
+      },
+      "historic:eschatology": {
+        "id": "historic:eschatology",
+        "title": "Esperança cristã e limites dos calendários dispensacionalistas",
+        "paragraphs": [
+          "Este percurso estuda a esperança a partir de ressurreição, juízo e consumação. A finalidade é retirar a cronologia especulativa do centro da formação, não afirmar que todo cristão dispensacionalista rejeita o credo. Dispensacionalismo é um quadro interpretativo que precisa ser identificado e argumentado; suas conclusões não são a leitura evidente de todo texto profético.",
+          "Westminster XXXII–XXXIII e a exposição ortodoxa sobre juízo permitem estudar morte, ressurreição e destino humano sem iniciar pela montagem de um calendário de notícias. Essas referências também têm posições próprias. A comparação deve verificar quais textos são usados e o que se afirma sobre sequência, povo de Deus e realização das promessas.",
+          "Em Marcos 13:28–37, expectativa e vigilância não fornecem ao leitor uma data calculável. Uma identificação entre um evento atual e uma imagem apocalíptica precisa justificar a passagem de contexto, gênero e referência. A crítica pode demonstrar esses saltos sem fingir que católicos, ortodoxos e reformados concordam em cada detalhe da escatologia."
+        ],
+        "references": [
+          "westminster",
+          "oca-judgment"
+        ],
+        "passages": [
+          {
+            "label": "Marcos 13:28–37",
+            "ref": {
+              "bookId": "mark",
+              "chapter": 13,
+              "verseStart": 28,
+              "verseEnd": 37,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          },
+          {
+            "label": "1 Coríntios 15:20–28",
+            "ref": {
+              "bookId": "1-corinthians",
+              "chapter": 15,
+              "verseStart": 20,
+              "verseEnd": 28,
+              "versificationSchemeId": "scriptorium-bcv-1"
+            }
+          }
+        ],
+        "deepening": {
+          "analysis": "A crítica de uma cronologia deve identificar os elos do argumento e não apenas zombar de uma previsão fracassada. Pergunte como uma imagem se torna evento, como uma sequência literária se torna cronológica e qual evidência poderia corrigir a interpretação apresentada.",
+          "caseStudy": "Considere um vídeo que liga uma guerra contemporânea a um número de Apocalipse. Exija a leitura da unidade, a explicação do número no gênero e a justificação da identificação histórica. Se esses passos estiverem ausentes, a conclusão é especulativa, mesmo quando apresentada com grande certeza.",
+          "reflection": "Escreva uma exposição de esperança cristã que inclua ressurreição, responsabilidade e cuidado presente. Depois examine uma previsão datada: separe a afirmação bíblica, a hipótese histórica e a especulação, indicando o que cada uma pode realmente sustentar."
+        },
+        "foundation": [
+          {
+            "claim": "Base bibliográfica do capítulo",
+            "area": "Teologia",
+            "status": "Bibliografia temática",
+            "basis": "A exposição é uma síntese editorial. As obras abaixo permitem examinar o tema e comparar perspectivas; sua presença não comprova automaticamente cada frase da aula.",
+            "sources": [
+              {
+                "title": "Confissão de Westminster",
+                "url": "https://opc.org/wcf.html",
+                "locator": "Recensão da OPC; identificar o capítulo consultado",
+                "perspective": "Fonte primária reformada, recensão da OPC",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              },
+              {
+                "title": "The Orthodox Faith — Judgment",
+                "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/judgment",
+                "locator": "Referência temática; consultar a unidade pertinente antes de atribuir uma afirmação ao autor",
+                "perspective": "Exposição ortodoxa sobre ressurreição, esperança e juízo",
+                "supports": "Leitura de referência para o problema apresentado neste capítulo.",
+                "limit": "O vínculo é bibliográfico. Não há atribuição automática de toda a redação do Scriptorium a esta fonte, nem revisão humana frase a frase."
+              }
+            ],
+            "alternatives": "Compare a pergunta, os pressupostos e o alcance de cada fonte. Uma posição confessional, um argumento filosófico e uma reconstrução histórica não têm o mesmo tipo de fundamentação."
+          }
+        ]
       }
     },
     "references": [
+      {
+        "id": "aquinas-grace-need",
+        "title": "Tomás de Aquino — Suma I–II, questão 109: necessidade da graça",
+        "url": "https://www.newadvent.org/summa/2109.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.109, artigos 1–10"
+      },
+      {
+        "id": "aquinas-grace-nature",
+        "title": "Tomás de Aquino — Suma I–II, questão 110: natureza da graça",
+        "url": "https://www.newadvent.org/summa/2110.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.110, artigos 1–4"
+      },
+      {
+        "id": "aquinas-justification",
+        "title": "Tomás de Aquino — Suma I–II, questão 113: justificação",
+        "url": "https://www.newadvent.org/summa/2113.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.113, especialmente artigos 1–6"
+      },
+      {
+        "id": "aquinas-predestination",
+        "title": "Tomás de Aquino — Suma I, questão 23: predestinação",
+        "url": "https://www.newadvent.org/summa/1023.htm",
+        "perspective": "Fonte escolástica católica; tradução histórica inglesa; q.23, artigos 1–8"
+      },
+      {
+        "id": "augustine-grace-will",
+        "title": "Agostinho — A graça e o livre-arbítrio",
+        "url": "https://www.newadvent.org/fathers/1510.htm",
+        "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 2–5 e 16–17"
+      },
+      {
+        "id": "augustine-spirit-letter",
+        "title": "Agostinho — O espírito e a letra",
+        "url": "https://www.newadvent.org/fathers/1502.htm",
+        "perspective": "Fonte patrística latina; tradução histórica inglesa; especialmente capítulos 3–5 e 21–22"
+      },
+      {
+        "id": "catechism-grace",
+        "title": "Catecismo católico — graça, justificação e santidade, §§1987–2029",
+        "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html",
+        "perspective": "Autodescrição magisterial católica em português; não consenso de todas as tradições"
+      },
+      {
+        "id": "catechism-freedom",
+        "title": "Catecismo católico — liberdade, §§1730–1742",
+        "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html",
+        "perspective": "Autodescrição magisterial católica em português; responsabilidade e liberdade"
+      },
+      {
+        "id": "catechism-worship",
+        "title": "Catecismo católico — superstição, idolatria e magia, §§2110–2117",
+        "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html",
+        "perspective": "Critério doutrinário católico em português; não prova de genealogia histórica entre religiões"
+      },
+      {
+        "id": "augsburg-justification",
+        "title": "Confissão de Augsburgo IV — justificação",
+        "url": "https://bookofconcord.org/augsburg-confession/of-justification/",
+        "perspective": "Fonte confessional luterana; tradução inglesa; artigo IV"
+      },
+      {
+        "id": "augsburg-obedience",
+        "title": "Confissão de Augsburgo VI — nova obediência",
+        "url": "https://bookofconcord.org/augsburg-confession/of-new-obedience/",
+        "perspective": "Fonte confessional luterana; tradução inglesa; artigo VI"
+      },
+      {
+        "id": "augsburg-free-will",
+        "title": "Confissão de Augsburgo XVIII — livre-arbítrio",
+        "url": "https://bookofconcord.org/augsburg-confession/of-free-will/",
+        "perspective": "Fonte confessional luterana; tradução inglesa; artigo XVIII"
+      },
+      {
+        "id": "oca-redemption",
+        "title": "The Orthodox Faith — Redenção",
+        "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/redemption",
+        "perspective": "Exposição ortodoxa bizantina da OCA em inglês; entrega de Cristo e salvação"
+      },
+      {
+        "id": "oca-eternal-life",
+        "title": "The Orthodox Faith — Vida eterna",
+        "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/eternal-life",
+        "perspective": "Exposição ortodoxa bizantina da OCA em inglês; comunhão e esperança"
+      },
+      {
+        "id": "finney-regeneration",
+        "title": "Finney — Systematic Theology, Lecture XXVIII: Regeneration",
+        "url": "https://www.ccel.org/ccel/finney/theology.iv.xxvii.html",
+        "perspective": "Objeto de crítica documental; teorias da regeneração; não recomendação normativa"
+      },
+      {
+        "id": "finney-evidence",
+        "title": "Finney — Systematic Theology, Lecture XXIX: Evidences of Regeneration",
+        "url": "https://www.ccel.org/ccel/finney/theology.iv.xxviii.html",
+        "perspective": "Objeto de crítica documental; evidências da regeneração; não recomendação normativa"
+      },
       {
         "id": "oca-councils",
         "title": "Os concílios — The Orthodox Faith",
@@ -19430,6 +22135,18 @@
         "guideId": "literatura-fontes"
       },
       {
+        "id": "path:cristianismo-historico",
+        "kind": "path",
+        "title": "Cristianismo histórico e discernimento",
+        "shortTitle": "Fundamentos cristãos",
+        "description": "Graça, salvação e vida cristã em fontes patrísticas, católicas, ortodoxas e confessionais. Exame crítico de decisionismo, prosperidade e sincretismos, com critérios e divergências explícitos.",
+        "journeyId": "teologia",
+        "pathId": "cristianismo-historico",
+        "x": 790,
+        "y": 120,
+        "guideId": "cristianismo-historico"
+      },
+      {
         "id": "path:exegese-recepcao",
         "kind": "path",
         "title": "Exegese e história da recepção",
@@ -19578,6 +22295,10 @@
       {
         "from": "study-origin",
         "to": "journey:literatura"
+      },
+      {
+        "from": "journey:teologia",
+        "to": "path:cristianismo-historico"
       },
       {
         "from": "journey:biblia",

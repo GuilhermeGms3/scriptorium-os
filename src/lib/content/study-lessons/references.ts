@@ -1,7 +1,9 @@
 import type { LessonReference } from "./types";
+import { HISTORIC_REFERENCES } from "./historic-references";
 
 /** Bibliography for original explanatory prose; external pages are never scraped at runtime. */
 export const LESSON_REFERENCES: readonly LessonReference[] = [
+  ...HISTORIC_REFERENCES,
   {
     id: "oca-councils",
     title: "Os concílios — The Orthodox Faith",

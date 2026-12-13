@@ -4,6 +4,10 @@ O Scriptorium é um sistema local-first para leitura bíblica, investigação te
 
 ## Arquitetura
 
+A trilha [Cristianismo histórico e discernimento](docs/content/cristianismo-historico-2026-12-13.md)
+acrescenta fundamentos da salvação, comparação confessional e crítica documentada
+de decisionismo, prosperidade, sincretismo e especulação escatológica.
+
 As [edições privadas de Bíblias e fontes de referência](docs/architecture/private-bible-editions.md)
 alimentam o leitor pelo workspace canônico. ARA, NAA, BKJ, ARIB, NBV da compilação,
 NVI, ACF e LTT têm cobertura parcial, com evidências de página e busca FTS;

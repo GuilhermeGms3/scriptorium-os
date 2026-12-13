@@ -502,7 +502,7 @@ class ReadingUiTest {
         val context = instrumentation.targetContext
         val repo = repository()
         val lessons = repo.catalog("lesson")
-        assertEquals(111, lessons.size)
+        assertEquals(112, lessons.size)
         lessons.forEach { row ->
             val chapters = repo.catalogItem(row.text("id"))!!.objects("chapters")
             assertTrue(row.text("id"), chapters.isNotEmpty() && chapters.all { it.has("deepening") })
@@ -517,7 +517,7 @@ class ReadingUiTest {
         assertEquals("matthew", target?.bookId); assertEquals(28, target?.chapter); assertEquals(16, target?.verse)
         back(); back(); reveal("Minha síntese"); click("Minha síntese"); waitNode(deeper.getString("reflection"))
         capture("depth-synthesis")
-        println("DEPTH_QA 111overlaidLessons/analysisCaseSynthesis/realBibleLink/preservedChapterIds passed")
+        println("DEPTH_QA 112overlaidLessons/analysisCaseSynthesis/realBibleLink/preservedChapterIds passed")
     }
     @Test fun discoveryUnlocksConceptsAndPersistsAcademicProgressWithRealReadings() {
         assumeTrue(InstrumentationRegistry.getArguments().getString("uiQa") == "true")

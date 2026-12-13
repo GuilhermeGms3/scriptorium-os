@@ -40,10 +40,10 @@ export const TEACHING_CHAPTERS: Readonly<Record<string, readonly LessonChapter[]
       "Graça, fé, justificação e transformação",
       [
         "Graça designa a iniciativa e o dom de Deus, não apenas uma recompensa por realizações humanas. As tradições cristãs discutem como essa iniciativa se relaciona com fé, liberdade, obras e vida comunitária. A divergência não pode ser resumida corretamente pela oposição entre pessoas que valorizam graça e pessoas que não a valorizam.",
-        "Na linguagem luterana da Confissão de Augsburgo, a justificação é apresentada como acolhimento por causa de Cristo mediante a fé, e não como conquista por mérito próprio. A tradição reformada também enfatiza a iniciativa divina e desenvolve discussões próprias sobre eleição e perseverança. Na apresentação wesleyana, graça preveniente, justificadora e santificadora descrevem dimensões da ação de Deus que antecede, acolhe e transforma a pessoa.",
+        "Augsburgo IV apresenta acolhimento por causa de Cristo mediante a fé; a tradição reformada desenvolve eleição e perseverança. Tomás, na Suma I–II, questões 109–113, examina necessidade, natureza e efeitos da graça. Essas fontes sustentam uma comparação histórica que distingue justificação e transformação sem reduzir a salvação a decisão pública ou desempenho religioso.",
         "Justificação e santificação são relacionadas de maneiras diferentes. A primeira pode enfatizar perdão, aceitação ou justiça; a segunda trata da transformação da vida. Confundir os termos impede perceber a questão real: como uma nova relação com Deus se relaciona com mudança de hábitos, amor ao próximo e ação ética. A distinção organiza o debate sem afirmar que essas dimensões sejam separáveis na experiência.",
       ],
-      ["augsburg", "wesley", "dort"],
+      ["augsburg", "aquinas-grace-need", "dort"],
     ),
   ],
   humanity: [
@@ -100,7 +100,7 @@ export const TEACHING_CHAPTERS: Readonly<Record<string, readonly LessonChapter[]
         "O capítulo 13 insere o amor nessa discussão, e o capítulo 14 relaciona o uso dos dons à edificação e à inteligibilidade. Assim, dom, fruto e serviço são categorias relacionadas, mas não idênticas. Em Gálatas 5, o fruto do Espírito descreve qualidades de uma vida transformada. Uma manifestação extraordinária, por si só, não substitui o discernimento ético nem prova maturidade espiritual.",
         "As igrejas diferem quanto à continuidade de determinados dons e à relação entre batismo, confirmação e experiência do Espírito. Pentecostais clássicos costumam distinguir o batismo no Espírito como capacitação; tradições sacramentais o relacionam a outros modos de iniciação e vida eclesial. Essas formulações são interpretações confessionais de conjuntos de textos, e precisam ser distinguidas do enredo de uma passagem específica.",
       ],
-      ["oca-spirit", "pentecostal"],
+      ["oca-spirit", "councils"],
     ),
     chapter(
       "spirit",
@@ -110,7 +110,7 @@ export const TEACHING_CHAPTERS: Readonly<Record<string, readonly LessonChapter[]
         "A formulação trinitária situa o Espírito em relação ao Pai e ao Filho e o distingue de uma força impessoal. O credo associado a Constantinopla desenvolve a confissão do Espírito em uma linguagem que articula vida, adoração e ação na história. Debates posteriores sobre a procedência do Espírito envolvem vocabulário teológico e relações entre igrejas orientais e ocidentais.",
         "A discussão sobre dons espirituais não é idêntica à doutrina trinitária do Espírito. Dons, frutos e experiências são interpretados de maneiras diferentes em comunidades cristãs. Uma descrição da experiência de uma comunidade não estabelece, sozinha, uma norma para todas as outras.",
       ],
-      ["oca", "pentecostal", "councils"],
+      ["oca", "augsburg", "councils"],
     ),
   ],
   hope: [
@@ -133,7 +133,7 @@ export const TEACHING_CHAPTERS: Readonly<Record<string, readonly LessonChapter[]
         "A literatura apocalíptica utiliza visões, símbolos e contrastes intensos para interpretar a história. Números, animais e imagens cósmicas participam dessa linguagem. Identificá-los diretamente com acontecimentos atuais, sem explicar os critérios dessa correspondência, transforma uma interpretação em uma afirmação que o texto não demonstra por si mesmo.",
         "Ressurreição não é simplesmente outro nome para sobrevivência da alma. A esperança cristã clássica envolve a pessoa e a superação da morte. Juízo final, por sua vez, articula responsabilidade e justiça. As tradições discutem a natureza dessa realização e a relação entre imagens bíblicas e formulações conceituais.",
       ],
-      ["oca", "pentecostal", "anglican"],
+      ["oca-judgment", "westminster", "anglican"],
     ),
   ],
   history: [

@@ -187,6 +187,8 @@ describe("Queda, graça e providência", () => {
       id: `course:${course.id}`,
     });
     expect(content.courses["course:genesis-1"]!.id).toBe("genesis-1");
-    expect(Object.keys(content.lessons)).toHaveLength(111);
+    expect(Object.keys(content.lessons)).toHaveLength(
+      Object.keys(PORTUGUESE_KNOWLEDGE_LABELS).length + STUDY_GUIDES.length,
+    );
   });
 });

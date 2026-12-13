@@ -37,6 +37,59 @@ const module = (
 
 /** Original editorial study prompts, not quotations or automatically verified doctrinal conclusions. */
 const CURRICULA: Record<string, { keywords: string[]; modules: StudyGuideModule[] }> = {
+  "cristianismo-historico": {
+    keywords: [
+      "graça",
+      "justificação",
+      "santificação",
+      "redenção",
+      "predestinação",
+      "regeneração",
+      "livre-arbítrio",
+      "glorificação",
+      "Agostinho",
+      "Suma",
+      "Catecismo",
+      "Westminster",
+      "Augsburgo",
+      "Ware",
+      "sincretismo",
+    ],
+    modules: [
+      module(
+        "Fundamentos e critérios",
+        "Leia credos e confissões como fontes identificadas. Distinga ortodoxia doutrinária e Igreja Ortodoxa; registre os acordos e as divergências entre católicos, ortodoxos e protestantes confessionais.",
+        "Qual padrão permite chamar uma tese de incompatível com a fé professada?",
+        [passage("1-corinthians", 15, "1 Coríntios 15")],
+      ),
+      module(
+        "Graça e vida nova",
+        "Estude graça, justificação, santificação, redenção e regeneração nas aulas desenvolvidas. Compare os localizadores da Suma, do Catecismo e de Augsburgo com as passagens completas.",
+        "Como a iniciativa divina se relaciona com fé, obras e transformação em cada fonte?",
+        [
+          passage("ephesians", 2, "Efésios 2"),
+          passage("romans", 6, "Romanos 6"),
+          passage("titus", 3, "Tito 3"),
+        ],
+      ),
+      module(
+        "Eleição, vontade e esperança",
+        "Leia predestinação, livre-arbítrio e glorificação sem reduzir eleição a fatalismo, vontade a autonomia absoluta ou salvação a êxito material. A divergência deve ser reconstruída antes de ser criticada.",
+        "Que premissa diferencia as explicações das tradições, e qual objeção cada uma enfrenta?",
+        [passage("romans", 8, "Romanos 8"), passage("philippians", 2, "Filipenses 2")],
+      ),
+      module(
+        "Discernimento e crítica",
+        "Examine decisionismo, barganha religiosa, manipulação espiritual e calendários especulativos. Para sincretismos, separe incompatibilidade doutrinária e genealogia histórica; semelhança entre práticas não comprova influência.",
+        "Qual prática está em exame, quem a descreve, qual critério é usado e o que a evidência permite concluir?",
+        [
+          passage("acts", 8, "Atos 8"),
+          passage("1-timothy", 6, "1 Timóteo 6"),
+          passage("mark", 13, "Marcos 13"),
+        ],
+      ),
+    ],
+  },
   "exegese-recepcao": {
     keywords: ["exegese", "contexto", "exegesis"],
     modules: [
